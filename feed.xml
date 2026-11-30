@@ -4,12 +4,12 @@
     <title>Au cinéma en ce moment</title>
     <link>https://www.themoviedb.org/movie/now-playing</link>
     <description>Films à l'affiche en France</description>
-    <lastBuildDate>Sun, 29 Nov 2026 13:57:23 -0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 16:34:37 -0000</lastBuildDate>
     <item>
       <title>Hunger Games : Lever de soleil sur la moisson</title>
       <link>https://www.themoviedb.org/movie/1300968</link>
       <guid>https://www.themoviedb.org/movie/1300968</guid>
-      <description>Alors que le jour se lève sur les 50e Hunger Games annuels, la peur s'empare des districts de Panem. Cette année, en l'honneur du Quarter Quell, deux fois plus de tributs seront tirés au sort. Dans le</description>
+      <description>Vingt-quatre ans avant les Jeux qui verront triompher Katniss Everdeen, Haymitch Abernathy, 16 ans, est tiré au sort pour participer aux 50ème Hunger Games, les plus cruels jamais organisés. Dans une </description>
       <enclosure url="https://image.tmdb.org/t/p/w500/y7ERc0si7ofoInHxf7D9l3s7JpQ.jpg" type="image/jpeg" length="0"/>
       <media:thumbnail url="https://image.tmdb.org/t/p/w500/y7ERc0si7ofoInHxf7D9l3s7JpQ.jpg"/>
       <media:content url="https://image.tmdb.org/t/p/w500/y7ERc0si7ofoInHxf7D9l3s7JpQ.jpg" medium="image"/>
@@ -49,6 +49,15 @@
       <enclosure url="https://image.tmdb.org/t/p/w500/fjoHeK9kmoN46dUPGVpZA5rD27g.jpg" type="image/jpeg" length="0"/>
       <media:thumbnail url="https://image.tmdb.org/t/p/w500/fjoHeK9kmoN46dUPGVpZA5rD27g.jpg"/>
       <media:content url="https://image.tmdb.org/t/p/w500/fjoHeK9kmoN46dUPGVpZA5rD27g.jpg" medium="image"/>
+    </item>
+    <item>
+      <title>Clayface</title>
+      <link>https://www.themoviedb.org/movie/1400940</link>
+      <guid>https://www.themoviedb.org/movie/1400940</guid>
+      <description>L'ascension fulgurante de Matt Hagen, de gamin des rues de Gotham à star hollywoodienne, est brutalement interrompue lorsqu'un baron du crime le laisse atrocement défiguré. Abandonné de tous et n'ayan</description>
+      <enclosure url="https://image.tmdb.org/t/p/w500/5RzUMLAYw2xHsd98UKcMC9s0ZQ.jpg" type="image/jpeg" length="0"/>
+      <media:thumbnail url="https://image.tmdb.org/t/p/w500/5RzUMLAYw2xHsd98UKcMC9s0ZQ.jpg"/>
+      <media:content url="https://image.tmdb.org/t/p/w500/5RzUMLAYw2xHsd98UKcMC9s0ZQ.jpg" medium="image"/>
     </item>
     <item>
       <title>Ghost Soldier</title>
@@ -100,9 +109,9 @@
       <link>https://www.themoviedb.org/movie/1567605</link>
       <guid>https://www.themoviedb.org/movie/1567605</guid>
       <description>Ebenezer Scrooge est un vieil homme avare, pingre et solitaire. Bien évidemment, il déteste et méprise Noël et tout ce qui engendre le bonheur. C'est alors qu'il reçoit la visite du fantôme d'un ancie</description>
-      <enclosure url="https://image.tmdb.org/t/p/w500/9RCnWkVOevfAVuSkYkQOg1k8QvO.jpg" type="image/jpeg" length="0"/>
-      <media:thumbnail url="https://image.tmdb.org/t/p/w500/9RCnWkVOevfAVuSkYkQOg1k8QvO.jpg"/>
-      <media:content url="https://image.tmdb.org/t/p/w500/9RCnWkVOevfAVuSkYkQOg1k8QvO.jpg" medium="image"/>
+      <enclosure url="https://image.tmdb.org/t/p/w500/nc4imzy22Le6FG2zF4frq4xsHan.jpg" type="image/jpeg" length="0"/>
+      <media:thumbnail url="https://image.tmdb.org/t/p/w500/nc4imzy22Le6FG2zF4frq4xsHan.jpg"/>
+      <media:content url="https://image.tmdb.org/t/p/w500/nc4imzy22Le6FG2zF4frq4xsHan.jpg" medium="image"/>
     </item>
     <item>
       <title>L'île des souvenirs</title>
@@ -114,13 +123,13 @@
       <media:content url="https://image.tmdb.org/t/p/w500/txvVTbY1cAsBe5tPX9c5m5SM3ml.jpg" medium="image"/>
     </item>
     <item>
-      <title>Clayface</title>
-      <link>https://www.themoviedb.org/movie/1400940</link>
-      <guid>https://www.themoviedb.org/movie/1400940</guid>
-      <description>L'ascension fulgurante de Matt Hagen, de gamin des rues de Gotham à star hollywoodienne, est brutalement interrompue lorsqu'un baron du crime le laisse atrocement défiguré. Abandonné de tous et n'ayan</description>
-      <enclosure url="https://image.tmdb.org/t/p/w500/5RzUMLAYw2xHsd98UKcMC9s0ZQ.jpg" type="image/jpeg" length="0"/>
-      <media:thumbnail url="https://image.tmdb.org/t/p/w500/5RzUMLAYw2xHsd98UKcMC9s0ZQ.jpg"/>
-      <media:content url="https://image.tmdb.org/t/p/w500/5RzUMLAYw2xHsd98UKcMC9s0ZQ.jpg" medium="image"/>
+      <title>Scene</title>
+      <link>https://www.themoviedb.org/movie/1402181</link>
+      <guid>https://www.themoviedb.org/movie/1402181</guid>
+      <description></description>
+      <enclosure url="https://image.tmdb.org/t/p/w500/kfc4w3OX8QsFm8f9MPUdmGheNl3.jpg" type="image/jpeg" length="0"/>
+      <media:thumbnail url="https://image.tmdb.org/t/p/w500/kfc4w3OX8QsFm8f9MPUdmGheNl3.jpg"/>
+      <media:content url="https://image.tmdb.org/t/p/w500/kfc4w3OX8QsFm8f9MPUdmGheNl3.jpg" medium="image"/>
     </item>
     <item>
       <title>Comment braquer une banque</title>
@@ -130,15 +139,6 @@
       <enclosure url="https://image.tmdb.org/t/p/w500/uvTMQzEU3b4GJLVv2HD318rb1sB.jpg" type="image/jpeg" length="0"/>
       <media:thumbnail url="https://image.tmdb.org/t/p/w500/uvTMQzEU3b4GJLVv2HD318rb1sB.jpg"/>
       <media:content url="https://image.tmdb.org/t/p/w500/uvTMQzEU3b4GJLVv2HD318rb1sB.jpg" medium="image"/>
-    </item>
-    <item>
-      <title>Wild Horse Nine</title>
-      <link>https://www.themoviedb.org/movie/891621</link>
-      <guid>https://www.themoviedb.org/movie/891621</guid>
-      <description>Peu avant le coup d'État chilien de 1973, deux agents de la CIA, Chris et Lee, sont envoyés de Santiago vers l'île de Pâques par leur supérieur, MJ. Au milieu des statues emblématiques de l'île, tandi</description>
-      <enclosure url="https://image.tmdb.org/t/p/w500/hnBtud9vLr9arsUW8nxrzIz2uA4.jpg" type="image/jpeg" length="0"/>
-      <media:thumbnail url="https://image.tmdb.org/t/p/w500/hnBtud9vLr9arsUW8nxrzIz2uA4.jpg"/>
-      <media:content url="https://image.tmdb.org/t/p/w500/hnBtud9vLr9arsUW8nxrzIz2uA4.jpg" medium="image"/>
     </item>
   </channel>
 </rss>
