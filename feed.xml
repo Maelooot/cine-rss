@@ -4,7 +4,7 @@
     <title>Au cinéma en ce moment</title>
     <link>https://www.themoviedb.org/movie/now-playing</link>
     <description>Films à l'affiche en France</description>
-    <lastBuildDate>Mon, 30 Nov 2026 16:34:37 -0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 23:27:55 -0000</lastBuildDate>
     <item>
       <title>Hunger Games : Lever de soleil sur la moisson</title>
       <link>https://www.themoviedb.org/movie/1300968</link>
@@ -13,6 +13,15 @@
       <enclosure url="https://image.tmdb.org/t/p/w500/y7ERc0si7ofoInHxf7D9l3s7JpQ.jpg" type="image/jpeg" length="0"/>
       <media:thumbnail url="https://image.tmdb.org/t/p/w500/y7ERc0si7ofoInHxf7D9l3s7JpQ.jpg"/>
       <media:content url="https://image.tmdb.org/t/p/w500/y7ERc0si7ofoInHxf7D9l3s7JpQ.jpg" medium="image"/>
+    </item>
+    <item>
+      <title>You Can See Everything</title>
+      <link>https://www.themoviedb.org/movie/1765072</link>
+      <guid>https://www.themoviedb.org/movie/1765072</guid>
+      <description>Trente-quatre jours avant son incarcération, Elizabeth Holmes, ancienne figure de la Silicon Valley et fondatrice déchue de Theranos, condamnée à plus de onze ans de prison pour avoir escroqué ses inv</description>
+      <enclosure url="https://image.tmdb.org/t/p/w500/hzRa2W9PIZkAwuijlsSMbte0bfq.jpg" type="image/jpeg" length="0"/>
+      <media:thumbnail url="https://image.tmdb.org/t/p/w500/hzRa2W9PIZkAwuijlsSMbte0bfq.jpg"/>
+      <media:content url="https://image.tmdb.org/t/p/w500/hzRa2W9PIZkAwuijlsSMbte0bfq.jpg" medium="image"/>
     </item>
     <item>
       <title>Hope</title>
@@ -24,13 +33,13 @@
       <media:content url="https://image.tmdb.org/t/p/w500/tGdFDoA9qyt0t6Qr9MFnOl8Z2Jz.jpg" medium="image"/>
     </item>
     <item>
-      <title>You Can See Everything</title>
-      <link>https://www.themoviedb.org/movie/1765072</link>
-      <guid>https://www.themoviedb.org/movie/1765072</guid>
-      <description>Trente-quatre jours avant son incarcération, Elizabeth Holmes, ancienne figure de la Silicon Valley et fondatrice déchue de Theranos, condamnée à plus de onze ans de prison pour avoir escroqué ses inv</description>
-      <enclosure url="https://image.tmdb.org/t/p/w500/hzRa2W9PIZkAwuijlsSMbte0bfq.jpg" type="image/jpeg" length="0"/>
-      <media:thumbnail url="https://image.tmdb.org/t/p/w500/hzRa2W9PIZkAwuijlsSMbte0bfq.jpg"/>
-      <media:content url="https://image.tmdb.org/t/p/w500/hzRa2W9PIZkAwuijlsSMbte0bfq.jpg" medium="image"/>
+      <title>Clayface</title>
+      <link>https://www.themoviedb.org/movie/1400940</link>
+      <guid>https://www.themoviedb.org/movie/1400940</guid>
+      <description>L'ascension fulgurante de Matt Hagen, de gamin des rues de Gotham à star hollywoodienne, est brutalement interrompue lorsqu'un baron du crime le laisse atrocement défiguré. Abandonné de tous et n'ayan</description>
+      <enclosure url="https://image.tmdb.org/t/p/w500/87MCmGEJHWg8cc1Ha0rUeEybBWG.jpg" type="image/jpeg" length="0"/>
+      <media:thumbnail url="https://image.tmdb.org/t/p/w500/87MCmGEJHWg8cc1Ha0rUeEybBWG.jpg"/>
+      <media:content url="https://image.tmdb.org/t/p/w500/87MCmGEJHWg8cc1Ha0rUeEybBWG.jpg" medium="image"/>
     </item>
     <item>
       <title>Billie, à la croisée des mondes</title>
@@ -49,15 +58,6 @@
       <enclosure url="https://image.tmdb.org/t/p/w500/fjoHeK9kmoN46dUPGVpZA5rD27g.jpg" type="image/jpeg" length="0"/>
       <media:thumbnail url="https://image.tmdb.org/t/p/w500/fjoHeK9kmoN46dUPGVpZA5rD27g.jpg"/>
       <media:content url="https://image.tmdb.org/t/p/w500/fjoHeK9kmoN46dUPGVpZA5rD27g.jpg" medium="image"/>
-    </item>
-    <item>
-      <title>Clayface</title>
-      <link>https://www.themoviedb.org/movie/1400940</link>
-      <guid>https://www.themoviedb.org/movie/1400940</guid>
-      <description>L'ascension fulgurante de Matt Hagen, de gamin des rues de Gotham à star hollywoodienne, est brutalement interrompue lorsqu'un baron du crime le laisse atrocement défiguré. Abandonné de tous et n'ayan</description>
-      <enclosure url="https://image.tmdb.org/t/p/w500/5RzUMLAYw2xHsd98UKcMC9s0ZQ.jpg" type="image/jpeg" length="0"/>
-      <media:thumbnail url="https://image.tmdb.org/t/p/w500/5RzUMLAYw2xHsd98UKcMC9s0ZQ.jpg"/>
-      <media:content url="https://image.tmdb.org/t/p/w500/5RzUMLAYw2xHsd98UKcMC9s0ZQ.jpg" medium="image"/>
     </item>
     <item>
       <title>Ghost Soldier</title>
@@ -114,7 +114,7 @@
       <media:content url="https://image.tmdb.org/t/p/w500/nc4imzy22Le6FG2zF4frq4xsHan.jpg" medium="image"/>
     </item>
     <item>
-      <title>L'île des souvenirs</title>
+      <title>L'Île des souvenirs</title>
       <link>https://www.themoviedb.org/movie/1465063</link>
       <guid>https://www.themoviedb.org/movie/1465063</guid>
       <description>Pendant qu'elles passent une dernière soirée ensemble avant de s'engager sur des voies différentes, Jo et Raissa, amies depuis toujours, trouvent un portail mystérieux qui les transporte sur Nakali, u</description>
@@ -132,13 +132,13 @@
       <media:content url="https://image.tmdb.org/t/p/w500/kfc4w3OX8QsFm8f9MPUdmGheNl3.jpg" medium="image"/>
     </item>
     <item>
-      <title>Comment braquer une banque</title>
-      <link>https://www.themoviedb.org/movie/1437511</link>
-      <guid>https://www.themoviedb.org/movie/1437511</guid>
-      <description>Une équipe de braqueurs filme ses hold-up en direct et devient viral. Mais leur célébrité grandissante attire l'attention d'un agent du FBI et d'une ingénieure informatique déterminés à les arrêter. A</description>
-      <enclosure url="https://image.tmdb.org/t/p/w500/uvTMQzEU3b4GJLVv2HD318rb1sB.jpg" type="image/jpeg" length="0"/>
-      <media:thumbnail url="https://image.tmdb.org/t/p/w500/uvTMQzEU3b4GJLVv2HD318rb1sB.jpg"/>
-      <media:content url="https://image.tmdb.org/t/p/w500/uvTMQzEU3b4GJLVv2HD318rb1sB.jpg" medium="image"/>
+      <title>Violent Night 2</title>
+      <link>https://www.themoviedb.org/movie/1078446</link>
+      <guid>https://www.themoviedb.org/movie/1078446</guid>
+      <description>Coupé du pôle Nord et coincé dans le centre commercial délabré de Silver Bell dans le New Jersey, un Père Noël toujours aussi blasé et bagarreur (David Harbour) doit défendre les commerçants terrorisé</description>
+      <enclosure url="https://image.tmdb.org/t/p/w500/tJ8iq0Vu6jEi7iDwgdHgXg6jyWO.jpg" type="image/jpeg" length="0"/>
+      <media:thumbnail url="https://image.tmdb.org/t/p/w500/tJ8iq0Vu6jEi7iDwgdHgXg6jyWO.jpg"/>
+      <media:content url="https://image.tmdb.org/t/p/w500/tJ8iq0Vu6jEi7iDwgdHgXg6jyWO.jpg" medium="image"/>
     </item>
   </channel>
 </rss>
