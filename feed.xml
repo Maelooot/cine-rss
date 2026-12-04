@@ -4,7 +4,7 @@
     <title>Au cinéma en ce moment</title>
     <link>https://www.themoviedb.org/movie/now-playing</link>
     <description>Films à l'affiche en France</description>
-    <lastBuildDate>Thu, 03 Dec 2026 04:36:10 -0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 05:43:51 -0000</lastBuildDate>
     <item>
       <title>Hunger Games : Lever de soleil sur la moisson</title>
       <link>https://www.themoviedb.org/movie/1300968</link>
@@ -78,15 +78,6 @@
       <media:content url="https://image.tmdb.org/t/p/w500/tAJeM7WTjgkvGeCH8zjIA7kFlHW.jpg" medium="image"/>
     </item>
     <item>
-      <title>Scrooge</title>
-      <link>https://www.themoviedb.org/movie/1567605</link>
-      <guid>https://www.themoviedb.org/movie/1567605</guid>
-      <description>Ebenezer Scrooge est un vieil homme avare, pingre et solitaire. Bien évidemment, il déteste et méprise Noël et tout ce qui engendre le bonheur. C'est alors qu'il reçoit la visite du fantôme d'un ancie</description>
-      <enclosure url="https://image.tmdb.org/t/p/w500/nc4imzy22Le6FG2zF4frq4xsHan.jpg" type="image/jpeg" length="0"/>
-      <media:thumbnail url="https://image.tmdb.org/t/p/w500/nc4imzy22Le6FG2zF4frq4xsHan.jpg"/>
-      <media:content url="https://image.tmdb.org/t/p/w500/nc4imzy22Le6FG2zF4frq4xsHan.jpg" medium="image"/>
-    </item>
-    <item>
       <title>Godzilla Minus Zero</title>
       <link>https://www.themoviedb.org/movie/1381071</link>
       <guid>https://www.themoviedb.org/movie/1381071</guid>
@@ -96,15 +87,6 @@
       <media:content url="https://image.tmdb.org/t/p/w500/cZrs6whBv4JpPxsNJ2ZefhgUUEF.jpg" medium="image"/>
     </item>
     <item>
-      <title>Wildwood : La prophétie de la forêt</title>
-      <link>https://www.themoviedb.org/movie/791523</link>
-      <guid>https://www.themoviedb.org/movie/791523</guid>
-      <description>Prue, une jeune fille courageuse, part à la recherche de son petit frère, enlevé et retenu dans la forêt interdite peuplée de créatures enchantées, d’alliés inattendus et d’adversaires redoutables. Ce</description>
-      <enclosure url="https://image.tmdb.org/t/p/w500/shb3OmIQACcqhRvIcXuba26cP0l.jpg" type="image/jpeg" length="0"/>
-      <media:thumbnail url="https://image.tmdb.org/t/p/w500/shb3OmIQACcqhRvIcXuba26cP0l.jpg"/>
-      <media:content url="https://image.tmdb.org/t/p/w500/shb3OmIQACcqhRvIcXuba26cP0l.jpg" medium="image"/>
-    </item>
-    <item>
       <title>Violent Night 2</title>
       <link>https://www.themoviedb.org/movie/1078446</link>
       <guid>https://www.themoviedb.org/movie/1078446</guid>
@@ -112,6 +94,24 @@
       <enclosure url="https://image.tmdb.org/t/p/w500/tJ8iq0Vu6jEi7iDwgdHgXg6jyWO.jpg" type="image/jpeg" length="0"/>
       <media:thumbnail url="https://image.tmdb.org/t/p/w500/tJ8iq0Vu6jEi7iDwgdHgXg6jyWO.jpg"/>
       <media:content url="https://image.tmdb.org/t/p/w500/tJ8iq0Vu6jEi7iDwgdHgXg6jyWO.jpg" medium="image"/>
+    </item>
+    <item>
+      <title>Scrooge</title>
+      <link>https://www.themoviedb.org/movie/1567605</link>
+      <guid>https://www.themoviedb.org/movie/1567605</guid>
+      <description>Ebenezer Scrooge est un vieil homme avare, pingre et solitaire. Bien évidemment, il déteste et méprise Noël et tout ce qui engendre le bonheur. C'est alors qu'il reçoit la visite du fantôme d'un ancie</description>
+      <enclosure url="https://image.tmdb.org/t/p/w500/nc4imzy22Le6FG2zF4frq4xsHan.jpg" type="image/jpeg" length="0"/>
+      <media:thumbnail url="https://image.tmdb.org/t/p/w500/nc4imzy22Le6FG2zF4frq4xsHan.jpg"/>
+      <media:content url="https://image.tmdb.org/t/p/w500/nc4imzy22Le6FG2zF4frq4xsHan.jpg" medium="image"/>
+    </item>
+    <item>
+      <title>Wildwood : La prophétie de la forêt</title>
+      <link>https://www.themoviedb.org/movie/791523</link>
+      <guid>https://www.themoviedb.org/movie/791523</guid>
+      <description>Prue, une jeune fille courageuse, part à la recherche de son petit frère, enlevé et retenu dans la forêt interdite peuplée de créatures enchantées, d’alliés inattendus et d’adversaires redoutables. Ce</description>
+      <enclosure url="https://image.tmdb.org/t/p/w500/shb3OmIQACcqhRvIcXuba26cP0l.jpg" type="image/jpeg" length="0"/>
+      <media:thumbnail url="https://image.tmdb.org/t/p/w500/shb3OmIQACcqhRvIcXuba26cP0l.jpg"/>
+      <media:content url="https://image.tmdb.org/t/p/w500/shb3OmIQACcqhRvIcXuba26cP0l.jpg" medium="image"/>
     </item>
     <item>
       <title>Scene</title>
