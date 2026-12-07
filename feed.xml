@@ -4,7 +4,16 @@
     <title>Au cinéma en ce moment</title>
     <link>https://www.themoviedb.org/movie/now-playing</link>
     <description>Films à l'affiche en France</description>
-    <lastBuildDate>Sun, 06 Dec 2026 14:11:12 -0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 16:39:36 -0000</lastBuildDate>
+    <item>
+      <title>2 Aile Arasında</title>
+      <link>https://www.themoviedb.org/movie/1301248</link>
+      <guid>https://www.themoviedb.org/movie/1301248</guid>
+      <description>Des années après s’être rencontrées pour la première fois dans le tumulte d’un mariage, deux familles se retrouvent de nouveau au cœur du chaos.</description>
+      <enclosure url="https://image.tmdb.org/t/p/w500/yxN4HqPSZxXcThktZNHd7zdInuM.jpg" type="image/jpeg" length="0"/>
+      <media:thumbnail url="https://image.tmdb.org/t/p/w500/yxN4HqPSZxXcThktZNHd7zdInuM.jpg"/>
+      <media:content url="https://image.tmdb.org/t/p/w500/yxN4HqPSZxXcThktZNHd7zdInuM.jpg" medium="image"/>
+    </item>
     <item>
       <title>Hunger Games : Lever de soleil sur la moisson</title>
       <link>https://www.themoviedb.org/movie/1300968</link>
@@ -15,24 +24,6 @@
       <media:content url="https://image.tmdb.org/t/p/w500/y7ERc0si7ofoInHxf7D9l3s7JpQ.jpg" medium="image"/>
     </item>
     <item>
-      <title>You Can See Everything</title>
-      <link>https://www.themoviedb.org/movie/1765072</link>
-      <guid>https://www.themoviedb.org/movie/1765072</guid>
-      <description>Trente-quatre jours avant son incarcération, Elizabeth Holmes, ancienne figure de la Silicon Valley et fondatrice déchue de Theranos, condamnée à plus de onze ans de prison pour avoir escroqué ses inv</description>
-      <enclosure url="https://image.tmdb.org/t/p/w500/hzRa2W9PIZkAwuijlsSMbte0bfq.jpg" type="image/jpeg" length="0"/>
-      <media:thumbnail url="https://image.tmdb.org/t/p/w500/hzRa2W9PIZkAwuijlsSMbte0bfq.jpg"/>
-      <media:content url="https://image.tmdb.org/t/p/w500/hzRa2W9PIZkAwuijlsSMbte0bfq.jpg" medium="image"/>
-    </item>
-    <item>
-      <title>2 Aile Arasında</title>
-      <link>https://www.themoviedb.org/movie/1301248</link>
-      <guid>https://www.themoviedb.org/movie/1301248</guid>
-      <description></description>
-      <enclosure url="https://image.tmdb.org/t/p/w500/yxN4HqPSZxXcThktZNHd7zdInuM.jpg" type="image/jpeg" length="0"/>
-      <media:thumbnail url="https://image.tmdb.org/t/p/w500/yxN4HqPSZxXcThktZNHd7zdInuM.jpg"/>
-      <media:content url="https://image.tmdb.org/t/p/w500/yxN4HqPSZxXcThktZNHd7zdInuM.jpg" medium="image"/>
-    </item>
-    <item>
       <title>Scene</title>
       <link>https://www.themoviedb.org/movie/1402181</link>
       <guid>https://www.themoviedb.org/movie/1402181</guid>
@@ -40,6 +31,15 @@
       <enclosure url="https://image.tmdb.org/t/p/w500/kfc4w3OX8QsFm8f9MPUdmGheNl3.jpg" type="image/jpeg" length="0"/>
       <media:thumbnail url="https://image.tmdb.org/t/p/w500/kfc4w3OX8QsFm8f9MPUdmGheNl3.jpg"/>
       <media:content url="https://image.tmdb.org/t/p/w500/kfc4w3OX8QsFm8f9MPUdmGheNl3.jpg" medium="image"/>
+    </item>
+    <item>
+      <title>You Can See Everything</title>
+      <link>https://www.themoviedb.org/movie/1765072</link>
+      <guid>https://www.themoviedb.org/movie/1765072</guid>
+      <description>Trente-quatre jours avant son incarcération, Elizabeth Holmes, ancienne figure de la Silicon Valley et fondatrice déchue de Theranos, condamnée à plus de onze ans de prison pour avoir escroqué ses inv</description>
+      <enclosure url="https://image.tmdb.org/t/p/w500/hzRa2W9PIZkAwuijlsSMbte0bfq.jpg" type="image/jpeg" length="0"/>
+      <media:thumbnail url="https://image.tmdb.org/t/p/w500/hzRa2W9PIZkAwuijlsSMbte0bfq.jpg"/>
+      <media:content url="https://image.tmdb.org/t/p/w500/hzRa2W9PIZkAwuijlsSMbte0bfq.jpg" medium="image"/>
     </item>
     <item>
       <title>Billie, à la croisée des mondes</title>
@@ -60,15 +60,6 @@
       <media:content url="https://image.tmdb.org/t/p/w500/tGdFDoA9qyt0t6Qr9MFnOl8Z2Jz.jpg" medium="image"/>
     </item>
     <item>
-      <title>Obsession</title>
-      <link>https://www.themoviedb.org/movie/1339713</link>
-      <guid>https://www.themoviedb.org/movie/1339713</guid>
-      <description>Et si vous pouviez réaliser votre rêve le plus fou ? Un jeune introverti met la main sur un objet magique capable d’exaucer n’importe quel souhait. Son crush de toujours tombe alors raide dingue de lu</description>
-      <enclosure url="https://image.tmdb.org/t/p/w500/mDCR1frpUvGfIKksuM440VLb7X9.jpg" type="image/jpeg" length="0"/>
-      <media:thumbnail url="https://image.tmdb.org/t/p/w500/mDCR1frpUvGfIKksuM440VLb7X9.jpg"/>
-      <media:content url="https://image.tmdb.org/t/p/w500/mDCR1frpUvGfIKksuM440VLb7X9.jpg" medium="image"/>
-    </item>
-    <item>
       <title>Ghost Soldier</title>
       <link>https://www.themoviedb.org/movie/1562642</link>
       <guid>https://www.themoviedb.org/movie/1562642</guid>
@@ -76,6 +67,15 @@
       <enclosure url="https://image.tmdb.org/t/p/w500/cKN3Dhlp6GY2VppTUJ5mUX6vSsS.jpg" type="image/jpeg" length="0"/>
       <media:thumbnail url="https://image.tmdb.org/t/p/w500/cKN3Dhlp6GY2VppTUJ5mUX6vSsS.jpg"/>
       <media:content url="https://image.tmdb.org/t/p/w500/cKN3Dhlp6GY2VppTUJ5mUX6vSsS.jpg" medium="image"/>
+    </item>
+    <item>
+      <title>Obsession</title>
+      <link>https://www.themoviedb.org/movie/1339713</link>
+      <guid>https://www.themoviedb.org/movie/1339713</guid>
+      <description>Et si vous pouviez réaliser votre rêve le plus fou ? Un jeune introverti met la main sur un objet magique capable d’exaucer n’importe quel souhait. Son crush de toujours tombe alors raide dingue de lu</description>
+      <enclosure url="https://image.tmdb.org/t/p/w500/mDCR1frpUvGfIKksuM440VLb7X9.jpg" type="image/jpeg" length="0"/>
+      <media:thumbnail url="https://image.tmdb.org/t/p/w500/mDCR1frpUvGfIKksuM440VLb7X9.jpg"/>
+      <media:content url="https://image.tmdb.org/t/p/w500/mDCR1frpUvGfIKksuM440VLb7X9.jpg" medium="image"/>
     </item>
     <item>
       <title>Violent Night 2</title>
