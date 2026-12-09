@@ -4,7 +4,7 @@
     <title>Au cinéma en ce moment</title>
     <link>https://www.themoviedb.org/movie/now-playing</link>
     <description>Films à l'affiche en France</description>
-    <lastBuildDate>Tue, 08 Dec 2026 16:14:00 -0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 18:41:17 -0000</lastBuildDate>
     <item>
       <title>2 Aile Arasında</title>
       <link>https://www.themoviedb.org/movie/1301248</link>
@@ -13,6 +13,15 @@
       <enclosure url="https://image.tmdb.org/t/p/w500/yxN4HqPSZxXcThktZNHd7zdInuM.jpg" type="image/jpeg" length="0"/>
       <media:thumbnail url="https://image.tmdb.org/t/p/w500/yxN4HqPSZxXcThktZNHd7zdInuM.jpg"/>
       <media:content url="https://image.tmdb.org/t/p/w500/yxN4HqPSZxXcThktZNHd7zdInuM.jpg" medium="image"/>
+    </item>
+    <item>
+      <title>Avengers : Doomsday</title>
+      <link>https://www.themoviedb.org/movie/1003596</link>
+      <guid>https://www.themoviedb.org/movie/1003596</guid>
+      <description>Les Avengers, les Wakandais, les Quatre Fantastiques, les New Avengers et les X-Men, tous héros issus de trois univers distincts se retrouvent sur une trajectoire de collision mortelle et font face à </description>
+      <enclosure url="https://image.tmdb.org/t/p/w500/xKkL4f32x48xDD9Js7OAeHaAp4S.jpg" type="image/jpeg" length="0"/>
+      <media:thumbnail url="https://image.tmdb.org/t/p/w500/xKkL4f32x48xDD9Js7OAeHaAp4S.jpg"/>
+      <media:content url="https://image.tmdb.org/t/p/w500/xKkL4f32x48xDD9Js7OAeHaAp4S.jpg" medium="image"/>
     </item>
     <item>
       <title>Hunger Games : Lever de soleil sur la moisson</title>
@@ -33,6 +42,24 @@
       <media:content url="https://image.tmdb.org/t/p/w500/kfc4w3OX8QsFm8f9MPUdmGheNl3.jpg" medium="image"/>
     </item>
     <item>
+      <title>Dune : Troisième partie</title>
+      <link>https://www.themoviedb.org/movie/1170608</link>
+      <guid>https://www.themoviedb.org/movie/1170608</guid>
+      <description>L'empereur Paul Atraides fait face aux retombées de son ascensions au pouvoir alors que des complots politiques et une guerre sainte à l'échelle de la galaxie mettent en danger l'avenir que lui seul p</description>
+      <enclosure url="https://image.tmdb.org/t/p/w500/kAGuZsiwtwerp1ilWBBLqpWuQ6W.jpg" type="image/jpeg" length="0"/>
+      <media:thumbnail url="https://image.tmdb.org/t/p/w500/kAGuZsiwtwerp1ilWBBLqpWuQ6W.jpg"/>
+      <media:content url="https://image.tmdb.org/t/p/w500/kAGuZsiwtwerp1ilWBBLqpWuQ6W.jpg" medium="image"/>
+    </item>
+    <item>
+      <title>Wildwood : La prophétie de la forêt</title>
+      <link>https://www.themoviedb.org/movie/791523</link>
+      <guid>https://www.themoviedb.org/movie/791523</guid>
+      <description>Prue, une jeune fille courageuse, part à la recherche de son petit frère, enlevé et retenu dans la forêt interdite peuplée de créatures enchantées, d’alliés inattendus et d’adversaires redoutables. Ce</description>
+      <enclosure url="https://image.tmdb.org/t/p/w500/t1ULVKdV69fQPu8BLPLyfrHuu28.jpg" type="image/jpeg" length="0"/>
+      <media:thumbnail url="https://image.tmdb.org/t/p/w500/t1ULVKdV69fQPu8BLPLyfrHuu28.jpg"/>
+      <media:content url="https://image.tmdb.org/t/p/w500/t1ULVKdV69fQPu8BLPLyfrHuu28.jpg" medium="image"/>
+    </item>
+    <item>
       <title>You Can See Everything</title>
       <link>https://www.themoviedb.org/movie/1765072</link>
       <guid>https://www.themoviedb.org/movie/1765072</guid>
@@ -42,13 +69,13 @@
       <media:content url="https://image.tmdb.org/t/p/w500/hzRa2W9PIZkAwuijlsSMbte0bfq.jpg" medium="image"/>
     </item>
     <item>
-      <title>Hope</title>
-      <link>https://www.themoviedb.org/movie/1058424</link>
-      <guid>https://www.themoviedb.org/movie/1058424</guid>
-      <description>Le chef de la police de Hope Harbor, un petit village situé près de la zone coréenne démilitarisée, enquêtee sur le cas d'une vache morte portant des blessures béantes. Des chasseurs affirment qu'un t</description>
-      <enclosure url="https://image.tmdb.org/t/p/w500/tGdFDoA9qyt0t6Qr9MFnOl8Z2Jz.jpg" type="image/jpeg" length="0"/>
-      <media:thumbnail url="https://image.tmdb.org/t/p/w500/tGdFDoA9qyt0t6Qr9MFnOl8Z2Jz.jpg"/>
-      <media:content url="https://image.tmdb.org/t/p/w500/tGdFDoA9qyt0t6Qr9MFnOl8Z2Jz.jpg" medium="image"/>
+      <title>Comment braquer une banque</title>
+      <link>https://www.themoviedb.org/movie/1437511</link>
+      <guid>https://www.themoviedb.org/movie/1437511</guid>
+      <description>Une bande de braqueurs adeptes des réseaux sociaux diffuse ses vols de banque en ligne et devient rapidement virale. Mais leur popularité grandissante attire l'attention d'un agent du FBI expérimenté </description>
+      <enclosure url="https://image.tmdb.org/t/p/w500/bAwHJo5V51jjvvO0EUlqlcllSFG.jpg" type="image/jpeg" length="0"/>
+      <media:thumbnail url="https://image.tmdb.org/t/p/w500/bAwHJo5V51jjvvO0EUlqlcllSFG.jpg"/>
+      <media:content url="https://image.tmdb.org/t/p/w500/bAwHJo5V51jjvvO0EUlqlcllSFG.jpg" medium="image"/>
     </item>
     <item>
       <title>Billie, à la croisée des mondes</title>
@@ -60,15 +87,6 @@
       <media:content url="https://image.tmdb.org/t/p/w500/r2JzhxYaRlPgIndM6wGLJJftTmG.jpg" medium="image"/>
     </item>
     <item>
-      <title>Obsession</title>
-      <link>https://www.themoviedb.org/movie/1339713</link>
-      <guid>https://www.themoviedb.org/movie/1339713</guid>
-      <description>Et si vous pouviez réaliser votre rêve le plus fou ? Un jeune introverti met la main sur un objet magique capable d’exaucer n’importe quel souhait. Son crush de toujours tombe alors raide dingue de lu</description>
-      <enclosure url="https://image.tmdb.org/t/p/w500/mDCR1frpUvGfIKksuM440VLb7X9.jpg" type="image/jpeg" length="0"/>
-      <media:thumbnail url="https://image.tmdb.org/t/p/w500/mDCR1frpUvGfIKksuM440VLb7X9.jpg"/>
-      <media:content url="https://image.tmdb.org/t/p/w500/mDCR1frpUvGfIKksuM440VLb7X9.jpg" medium="image"/>
-    </item>
-    <item>
       <title>Ghost Soldier</title>
       <link>https://www.themoviedb.org/movie/1562642</link>
       <guid>https://www.themoviedb.org/movie/1562642</guid>
@@ -76,15 +94,6 @@
       <enclosure url="https://image.tmdb.org/t/p/w500/cKN3Dhlp6GY2VppTUJ5mUX6vSsS.jpg" type="image/jpeg" length="0"/>
       <media:thumbnail url="https://image.tmdb.org/t/p/w500/cKN3Dhlp6GY2VppTUJ5mUX6vSsS.jpg"/>
       <media:content url="https://image.tmdb.org/t/p/w500/cKN3Dhlp6GY2VppTUJ5mUX6vSsS.jpg" medium="image"/>
-    </item>
-    <item>
-      <title>Violent Night 2</title>
-      <link>https://www.themoviedb.org/movie/1078446</link>
-      <guid>https://www.themoviedb.org/movie/1078446</guid>
-      <description>Coupé du pôle Nord et coincé dans le centre commercial délabré de Silver Bell dans le New Jersey, un père Noël toujours aussi blasé et bagarreur (David Harbour) doit défendre les commerçants terrorisé</description>
-      <enclosure url="https://image.tmdb.org/t/p/w500/tJ8iq0Vu6jEi7iDwgdHgXg6jyWO.jpg" type="image/jpeg" length="0"/>
-      <media:thumbnail url="https://image.tmdb.org/t/p/w500/tJ8iq0Vu6jEi7iDwgdHgXg6jyWO.jpg"/>
-      <media:content url="https://image.tmdb.org/t/p/w500/tJ8iq0Vu6jEi7iDwgdHgXg6jyWO.jpg" medium="image"/>
     </item>
     <item>
       <title>Ramayana : L'avènement d'une légende</title>
@@ -96,13 +105,13 @@
       <media:content url="https://image.tmdb.org/t/p/w500/sCqbbDIfLfO52FWjmuVOVZKkVyV.jpg" medium="image"/>
     </item>
     <item>
-      <title>Mon beau-père, ma belle-fille et moi</title>
-      <link>https://www.themoviedb.org/movie/1400336</link>
-      <guid>https://www.themoviedb.org/movie/1400336</guid>
-      <description>Henry Focker, fils de Greg et Pam, fait face au chaos familial lorsqu'il décide d'épouser une femme têtue qui semble totalement incompatible avec lui.</description>
-      <enclosure url="https://image.tmdb.org/t/p/w500/tAJeM7WTjgkvGeCH8zjIA7kFlHW.jpg" type="image/jpeg" length="0"/>
-      <media:thumbnail url="https://image.tmdb.org/t/p/w500/tAJeM7WTjgkvGeCH8zjIA7kFlHW.jpg"/>
-      <media:content url="https://image.tmdb.org/t/p/w500/tAJeM7WTjgkvGeCH8zjIA7kFlHW.jpg" medium="image"/>
+      <title>Violent Night 2</title>
+      <link>https://www.themoviedb.org/movie/1078446</link>
+      <guid>https://www.themoviedb.org/movie/1078446</guid>
+      <description>Coupé du pôle Nord et coincé dans le centre commercial délabré de Silver Bell dans le New Jersey, un père Noël toujours aussi blasé et bagarreur (David Harbour) doit défendre les commerçants terrorisé</description>
+      <enclosure url="https://image.tmdb.org/t/p/w500/tJ8iq0Vu6jEi7iDwgdHgXg6jyWO.jpg" type="image/jpeg" length="0"/>
+      <media:thumbnail url="https://image.tmdb.org/t/p/w500/tJ8iq0Vu6jEi7iDwgdHgXg6jyWO.jpg"/>
+      <media:content url="https://image.tmdb.org/t/p/w500/tJ8iq0Vu6jEi7iDwgdHgXg6jyWO.jpg" medium="image"/>
     </item>
     <item>
       <title>Scrooge</title>
@@ -114,31 +123,22 @@
       <media:content url="https://image.tmdb.org/t/p/w500/nc4imzy22Le6FG2zF4frq4xsHan.jpg" medium="image"/>
     </item>
     <item>
-      <title>Godzilla Minus Zero</title>
-      <link>https://www.themoviedb.org/movie/1381071</link>
-      <guid>https://www.themoviedb.org/movie/1381071</guid>
-      <description>Japon après la Seconde Guerre mondiale, Shikishima Koichi, un ancien pilote kamikaze survit à une rencontre avec Godzilla et souffre de symptômes de stress post-traumatique. Lorsque la créature réappa</description>
-      <enclosure url="https://image.tmdb.org/t/p/w500/cZrs6whBv4JpPxsNJ2ZefhgUUEF.jpg" type="image/jpeg" length="0"/>
-      <media:thumbnail url="https://image.tmdb.org/t/p/w500/cZrs6whBv4JpPxsNJ2ZefhgUUEF.jpg"/>
-      <media:content url="https://image.tmdb.org/t/p/w500/cZrs6whBv4JpPxsNJ2ZefhgUUEF.jpg" medium="image"/>
+      <title>La bola negra</title>
+      <link>https://www.themoviedb.org/movie/1422041</link>
+      <guid>https://www.themoviedb.org/movie/1422041</guid>
+      <description>Espagne 1932, 1937, 2017. Trois hommes. Trois époques. Un même fil invisible de désir, de douleur et d'héritage. LA BOLA NEGRA traverse le temps pour révéler ce qui les unit.</description>
+      <enclosure url="https://image.tmdb.org/t/p/w500/ttsFxxHKwCHrtAGJt58rpNqHdFw.jpg" type="image/jpeg" length="0"/>
+      <media:thumbnail url="https://image.tmdb.org/t/p/w500/ttsFxxHKwCHrtAGJt58rpNqHdFw.jpg"/>
+      <media:content url="https://image.tmdb.org/t/p/w500/ttsFxxHKwCHrtAGJt58rpNqHdFw.jpg" medium="image"/>
     </item>
     <item>
-      <title>Wildwood : La prophétie de la forêt</title>
-      <link>https://www.themoviedb.org/movie/791523</link>
-      <guid>https://www.themoviedb.org/movie/791523</guid>
-      <description>Prue, une jeune fille courageuse, part à la recherche de son petit frère, enlevé et retenu dans la forêt interdite peuplée de créatures enchantées, d’alliés inattendus et d’adversaires redoutables. Ce</description>
-      <enclosure url="https://image.tmdb.org/t/p/w500/shb3OmIQACcqhRvIcXuba26cP0l.jpg" type="image/jpeg" length="0"/>
-      <media:thumbnail url="https://image.tmdb.org/t/p/w500/shb3OmIQACcqhRvIcXuba26cP0l.jpg"/>
-      <media:content url="https://image.tmdb.org/t/p/w500/shb3OmIQACcqhRvIcXuba26cP0l.jpg" medium="image"/>
-    </item>
-    <item>
-      <title>Le Chat Chapeauté</title>
-      <link>https://www.themoviedb.org/movie/1117898</link>
-      <guid>https://www.themoviedb.org/movie/1117898</guid>
-      <description>Le Chat se voit confier sa mission la plus difficile jusqu'à présent... aider deux frères et sœurs qui ont du mal à s'installer dans une nouvelle ville.</description>
-      <enclosure url="https://image.tmdb.org/t/p/w500/jBcFgdERUGw0au9fYZc5X9M8Dfs.jpg" type="image/jpeg" length="0"/>
-      <media:thumbnail url="https://image.tmdb.org/t/p/w500/jBcFgdERUGw0au9fYZc5X9M8Dfs.jpg"/>
-      <media:content url="https://image.tmdb.org/t/p/w500/jBcFgdERUGw0au9fYZc5X9M8Dfs.jpg" medium="image"/>
+      <title>Mon beau-père, ma belle-fille et moi</title>
+      <link>https://www.themoviedb.org/movie/1400336</link>
+      <guid>https://www.themoviedb.org/movie/1400336</guid>
+      <description>Henry Focker, fils de Greg et Pam, fait face au chaos familial lorsqu'il décide d'épouser une femme têtue qui semble totalement incompatible avec lui.</description>
+      <enclosure url="https://image.tmdb.org/t/p/w500/tAJeM7WTjgkvGeCH8zjIA7kFlHW.jpg" type="image/jpeg" length="0"/>
+      <media:thumbnail url="https://image.tmdb.org/t/p/w500/tAJeM7WTjgkvGeCH8zjIA7kFlHW.jpg"/>
+      <media:content url="https://image.tmdb.org/t/p/w500/tAJeM7WTjgkvGeCH8zjIA7kFlHW.jpg" medium="image"/>
     </item>
   </channel>
 </rss>
