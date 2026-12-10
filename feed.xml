@@ -4,7 +4,7 @@
     <title>Au cinéma en ce moment</title>
     <link>https://www.themoviedb.org/movie/now-playing</link>
     <description>Films à l'affiche en France</description>
-    <lastBuildDate>Wed, 09 Dec 2026 18:41:17 -0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 20:35:19 -0000</lastBuildDate>
     <item>
       <title>2 Aile Arasında</title>
       <link>https://www.themoviedb.org/movie/1301248</link>
@@ -42,6 +42,15 @@
       <media:content url="https://image.tmdb.org/t/p/w500/kfc4w3OX8QsFm8f9MPUdmGheNl3.jpg" medium="image"/>
     </item>
     <item>
+      <title>Comment braquer une banque</title>
+      <link>https://www.themoviedb.org/movie/1437511</link>
+      <guid>https://www.themoviedb.org/movie/1437511</guid>
+      <description>Une bande de braqueurs adeptes des réseaux sociaux diffuse ses vols de banque en ligne et devient rapidement virale. Mais leur popularité grandissante attire l'attention d'un agent du FBI expérimenté </description>
+      <enclosure url="https://image.tmdb.org/t/p/w500/bAwHJo5V51jjvvO0EUlqlcllSFG.jpg" type="image/jpeg" length="0"/>
+      <media:thumbnail url="https://image.tmdb.org/t/p/w500/bAwHJo5V51jjvvO0EUlqlcllSFG.jpg"/>
+      <media:content url="https://image.tmdb.org/t/p/w500/bAwHJo5V51jjvvO0EUlqlcllSFG.jpg" medium="image"/>
+    </item>
+    <item>
       <title>Dune : Troisième partie</title>
       <link>https://www.themoviedb.org/movie/1170608</link>
       <guid>https://www.themoviedb.org/movie/1170608</guid>
@@ -55,9 +64,9 @@
       <link>https://www.themoviedb.org/movie/791523</link>
       <guid>https://www.themoviedb.org/movie/791523</guid>
       <description>Prue, une jeune fille courageuse, part à la recherche de son petit frère, enlevé et retenu dans la forêt interdite peuplée de créatures enchantées, d’alliés inattendus et d’adversaires redoutables. Ce</description>
-      <enclosure url="https://image.tmdb.org/t/p/w500/t1ULVKdV69fQPu8BLPLyfrHuu28.jpg" type="image/jpeg" length="0"/>
-      <media:thumbnail url="https://image.tmdb.org/t/p/w500/t1ULVKdV69fQPu8BLPLyfrHuu28.jpg"/>
-      <media:content url="https://image.tmdb.org/t/p/w500/t1ULVKdV69fQPu8BLPLyfrHuu28.jpg" medium="image"/>
+      <enclosure url="https://image.tmdb.org/t/p/w500/ygksy1vwcudJLscSD0tk6cLJiIQ.jpg" type="image/jpeg" length="0"/>
+      <media:thumbnail url="https://image.tmdb.org/t/p/w500/ygksy1vwcudJLscSD0tk6cLJiIQ.jpg"/>
+      <media:content url="https://image.tmdb.org/t/p/w500/ygksy1vwcudJLscSD0tk6cLJiIQ.jpg" medium="image"/>
     </item>
     <item>
       <title>You Can See Everything</title>
@@ -67,15 +76,6 @@
       <enclosure url="https://image.tmdb.org/t/p/w500/hzRa2W9PIZkAwuijlsSMbte0bfq.jpg" type="image/jpeg" length="0"/>
       <media:thumbnail url="https://image.tmdb.org/t/p/w500/hzRa2W9PIZkAwuijlsSMbte0bfq.jpg"/>
       <media:content url="https://image.tmdb.org/t/p/w500/hzRa2W9PIZkAwuijlsSMbte0bfq.jpg" medium="image"/>
-    </item>
-    <item>
-      <title>Comment braquer une banque</title>
-      <link>https://www.themoviedb.org/movie/1437511</link>
-      <guid>https://www.themoviedb.org/movie/1437511</guid>
-      <description>Une bande de braqueurs adeptes des réseaux sociaux diffuse ses vols de banque en ligne et devient rapidement virale. Mais leur popularité grandissante attire l'attention d'un agent du FBI expérimenté </description>
-      <enclosure url="https://image.tmdb.org/t/p/w500/bAwHJo5V51jjvvO0EUlqlcllSFG.jpg" type="image/jpeg" length="0"/>
-      <media:thumbnail url="https://image.tmdb.org/t/p/w500/bAwHJo5V51jjvvO0EUlqlcllSFG.jpg"/>
-      <media:content url="https://image.tmdb.org/t/p/w500/bAwHJo5V51jjvvO0EUlqlcllSFG.jpg" medium="image"/>
     </item>
     <item>
       <title>Billie, à la croisée des mondes</title>
@@ -105,6 +105,15 @@
       <media:content url="https://image.tmdb.org/t/p/w500/sCqbbDIfLfO52FWjmuVOVZKkVyV.jpg" medium="image"/>
     </item>
     <item>
+      <title>Godzilla Minus Zero</title>
+      <link>https://www.themoviedb.org/movie/1381071</link>
+      <guid>https://www.themoviedb.org/movie/1381071</guid>
+      <description>Japon après la Seconde Guerre mondiale, Shikishima Koichi, un ancien pilote kamikaze survit à une rencontre avec Godzilla et souffre de symptômes de stress post-traumatique. Lorsque la créature réappa</description>
+      <enclosure url="https://image.tmdb.org/t/p/w500/cZrs6whBv4JpPxsNJ2ZefhgUUEF.jpg" type="image/jpeg" length="0"/>
+      <media:thumbnail url="https://image.tmdb.org/t/p/w500/cZrs6whBv4JpPxsNJ2ZefhgUUEF.jpg"/>
+      <media:content url="https://image.tmdb.org/t/p/w500/cZrs6whBv4JpPxsNJ2ZefhgUUEF.jpg" medium="image"/>
+    </item>
+    <item>
       <title>Violent Night 2</title>
       <link>https://www.themoviedb.org/movie/1078446</link>
       <guid>https://www.themoviedb.org/movie/1078446</guid>
@@ -130,15 +139,6 @@
       <enclosure url="https://image.tmdb.org/t/p/w500/ttsFxxHKwCHrtAGJt58rpNqHdFw.jpg" type="image/jpeg" length="0"/>
       <media:thumbnail url="https://image.tmdb.org/t/p/w500/ttsFxxHKwCHrtAGJt58rpNqHdFw.jpg"/>
       <media:content url="https://image.tmdb.org/t/p/w500/ttsFxxHKwCHrtAGJt58rpNqHdFw.jpg" medium="image"/>
-    </item>
-    <item>
-      <title>Mon beau-père, ma belle-fille et moi</title>
-      <link>https://www.themoviedb.org/movie/1400336</link>
-      <guid>https://www.themoviedb.org/movie/1400336</guid>
-      <description>Henry Focker, fils de Greg et Pam, fait face au chaos familial lorsqu'il décide d'épouser une femme têtue qui semble totalement incompatible avec lui.</description>
-      <enclosure url="https://image.tmdb.org/t/p/w500/tAJeM7WTjgkvGeCH8zjIA7kFlHW.jpg" type="image/jpeg" length="0"/>
-      <media:thumbnail url="https://image.tmdb.org/t/p/w500/tAJeM7WTjgkvGeCH8zjIA7kFlHW.jpg"/>
-      <media:content url="https://image.tmdb.org/t/p/w500/tAJeM7WTjgkvGeCH8zjIA7kFlHW.jpg" medium="image"/>
     </item>
   </channel>
 </rss>
