@@ -4,7 +4,7 @@
     <title>Au cinéma en ce moment</title>
     <link>https://www.themoviedb.org/movie/now-playing</link>
     <description>Films à l'affiche en France</description>
-    <lastBuildDate>Thu, 10 Dec 2026 20:35:19 -0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 21:42:25 -0000</lastBuildDate>
     <item>
       <title>2 Aile Arasında</title>
       <link>https://www.themoviedb.org/movie/1301248</link>
@@ -42,15 +42,6 @@
       <media:content url="https://image.tmdb.org/t/p/w500/kfc4w3OX8QsFm8f9MPUdmGheNl3.jpg" medium="image"/>
     </item>
     <item>
-      <title>Comment braquer une banque</title>
-      <link>https://www.themoviedb.org/movie/1437511</link>
-      <guid>https://www.themoviedb.org/movie/1437511</guid>
-      <description>Une bande de braqueurs adeptes des réseaux sociaux diffuse ses vols de banque en ligne et devient rapidement virale. Mais leur popularité grandissante attire l'attention d'un agent du FBI expérimenté </description>
-      <enclosure url="https://image.tmdb.org/t/p/w500/bAwHJo5V51jjvvO0EUlqlcllSFG.jpg" type="image/jpeg" length="0"/>
-      <media:thumbnail url="https://image.tmdb.org/t/p/w500/bAwHJo5V51jjvvO0EUlqlcllSFG.jpg"/>
-      <media:content url="https://image.tmdb.org/t/p/w500/bAwHJo5V51jjvvO0EUlqlcllSFG.jpg" medium="image"/>
-    </item>
-    <item>
       <title>Dune : Troisième partie</title>
       <link>https://www.themoviedb.org/movie/1170608</link>
       <guid>https://www.themoviedb.org/movie/1170608</guid>
@@ -58,6 +49,15 @@
       <enclosure url="https://image.tmdb.org/t/p/w500/kAGuZsiwtwerp1ilWBBLqpWuQ6W.jpg" type="image/jpeg" length="0"/>
       <media:thumbnail url="https://image.tmdb.org/t/p/w500/kAGuZsiwtwerp1ilWBBLqpWuQ6W.jpg"/>
       <media:content url="https://image.tmdb.org/t/p/w500/kAGuZsiwtwerp1ilWBBLqpWuQ6W.jpg" medium="image"/>
+    </item>
+    <item>
+      <title>Comment braquer une banque</title>
+      <link>https://www.themoviedb.org/movie/1437511</link>
+      <guid>https://www.themoviedb.org/movie/1437511</guid>
+      <description>Une bande de braqueurs adeptes des réseaux sociaux diffuse ses vols de banque en ligne et devient rapidement virale. Mais leur popularité grandissante attire l'attention d'un agent du FBI expérimenté </description>
+      <enclosure url="https://image.tmdb.org/t/p/w500/9yjQAChzKS2kvPK8Ci7zoXbuIoq.jpg" type="image/jpeg" length="0"/>
+      <media:thumbnail url="https://image.tmdb.org/t/p/w500/9yjQAChzKS2kvPK8Ci7zoXbuIoq.jpg"/>
+      <media:content url="https://image.tmdb.org/t/p/w500/9yjQAChzKS2kvPK8Ci7zoXbuIoq.jpg" medium="image"/>
     </item>
     <item>
       <title>Wildwood : La prophétie de la forêt</title>
@@ -78,15 +78,6 @@
       <media:content url="https://image.tmdb.org/t/p/w500/hzRa2W9PIZkAwuijlsSMbte0bfq.jpg" medium="image"/>
     </item>
     <item>
-      <title>Billie, à la croisée des mondes</title>
-      <link>https://www.themoviedb.org/movie/1538497</link>
-      <guid>https://www.themoviedb.org/movie/1538497</guid>
-      <description>Une adolescente maladroite et sa mère supra-organisée découvrent que ce qui la rend unique pourrait bien provenir de pouvoirs magiques capables non seulement de chambouler leur vie mais aussi le monde</description>
-      <enclosure url="https://image.tmdb.org/t/p/w500/r2JzhxYaRlPgIndM6wGLJJftTmG.jpg" type="image/jpeg" length="0"/>
-      <media:thumbnail url="https://image.tmdb.org/t/p/w500/r2JzhxYaRlPgIndM6wGLJJftTmG.jpg"/>
-      <media:content url="https://image.tmdb.org/t/p/w500/r2JzhxYaRlPgIndM6wGLJJftTmG.jpg" medium="image"/>
-    </item>
-    <item>
       <title>Ghost Soldier</title>
       <link>https://www.themoviedb.org/movie/1562642</link>
       <guid>https://www.themoviedb.org/movie/1562642</guid>
@@ -94,6 +85,15 @@
       <enclosure url="https://image.tmdb.org/t/p/w500/cKN3Dhlp6GY2VppTUJ5mUX6vSsS.jpg" type="image/jpeg" length="0"/>
       <media:thumbnail url="https://image.tmdb.org/t/p/w500/cKN3Dhlp6GY2VppTUJ5mUX6vSsS.jpg"/>
       <media:content url="https://image.tmdb.org/t/p/w500/cKN3Dhlp6GY2VppTUJ5mUX6vSsS.jpg" medium="image"/>
+    </item>
+    <item>
+      <title>Billie, à la croisée des mondes</title>
+      <link>https://www.themoviedb.org/movie/1538497</link>
+      <guid>https://www.themoviedb.org/movie/1538497</guid>
+      <description>Une adolescente maladroite et sa mère supra-organisée découvrent que ce qui la rend unique pourrait bien provenir de pouvoirs magiques capables non seulement de chambouler leur vie mais aussi le monde</description>
+      <enclosure url="https://image.tmdb.org/t/p/w500/r2JzhxYaRlPgIndM6wGLJJftTmG.jpg" type="image/jpeg" length="0"/>
+      <media:thumbnail url="https://image.tmdb.org/t/p/w500/r2JzhxYaRlPgIndM6wGLJJftTmG.jpg"/>
+      <media:content url="https://image.tmdb.org/t/p/w500/r2JzhxYaRlPgIndM6wGLJJftTmG.jpg" medium="image"/>
     </item>
     <item>
       <title>Ramayana : L'avènement d'une légende</title>
