@@ -4,16 +4,7 @@
     <title>Au cinéma en ce moment</title>
     <link>https://www.themoviedb.org/movie/now-playing</link>
     <description>Films à l'affiche en France</description>
-    <lastBuildDate>Fri, 11 Dec 2026 21:42:25 -0000</lastBuildDate>
-    <item>
-      <title>2 Aile Arasında</title>
-      <link>https://www.themoviedb.org/movie/1301248</link>
-      <guid>https://www.themoviedb.org/movie/1301248</guid>
-      <description>Des années après s’être rencontrées pour la première fois dans le tumulte d’un mariage, deux familles se retrouvent de nouveau au cœur du chaos.</description>
-      <enclosure url="https://image.tmdb.org/t/p/w500/yxN4HqPSZxXcThktZNHd7zdInuM.jpg" type="image/jpeg" length="0"/>
-      <media:thumbnail url="https://image.tmdb.org/t/p/w500/yxN4HqPSZxXcThktZNHd7zdInuM.jpg"/>
-      <media:content url="https://image.tmdb.org/t/p/w500/yxN4HqPSZxXcThktZNHd7zdInuM.jpg" medium="image"/>
-    </item>
+    <lastBuildDate>Sat, 12 Dec 2026 20:25:15 -0000</lastBuildDate>
     <item>
       <title>Avengers : Doomsday</title>
       <link>https://www.themoviedb.org/movie/1003596</link>
@@ -22,6 +13,15 @@
       <enclosure url="https://image.tmdb.org/t/p/w500/xKkL4f32x48xDD9Js7OAeHaAp4S.jpg" type="image/jpeg" length="0"/>
       <media:thumbnail url="https://image.tmdb.org/t/p/w500/xKkL4f32x48xDD9Js7OAeHaAp4S.jpg"/>
       <media:content url="https://image.tmdb.org/t/p/w500/xKkL4f32x48xDD9Js7OAeHaAp4S.jpg" medium="image"/>
+    </item>
+    <item>
+      <title>2 Aile Arasında</title>
+      <link>https://www.themoviedb.org/movie/1301248</link>
+      <guid>https://www.themoviedb.org/movie/1301248</guid>
+      <description>Des années après s’être rencontrées pour la première fois dans le tumulte d’un mariage, deux familles se retrouvent de nouveau au cœur du chaos.</description>
+      <enclosure url="https://image.tmdb.org/t/p/w500/yxN4HqPSZxXcThktZNHd7zdInuM.jpg" type="image/jpeg" length="0"/>
+      <media:thumbnail url="https://image.tmdb.org/t/p/w500/yxN4HqPSZxXcThktZNHd7zdInuM.jpg"/>
+      <media:content url="https://image.tmdb.org/t/p/w500/yxN4HqPSZxXcThktZNHd7zdInuM.jpg" medium="image"/>
     </item>
     <item>
       <title>Hunger Games : Lever de soleil sur la moisson</title>
