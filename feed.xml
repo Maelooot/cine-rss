@@ -4,7 +4,7 @@
     <title>Au cinéma en ce moment</title>
     <link>https://www.themoviedb.org/movie/now-playing</link>
     <description>Films à l'affiche en France</description>
-    <lastBuildDate>Sun, 13 Dec 2026 19:43:31 -0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 21:58:19 -0000</lastBuildDate>
     <item>
       <title>Avengers : Doomsday</title>
       <link>https://www.themoviedb.org/movie/1003596</link>
@@ -42,15 +42,6 @@
       <media:content url="https://image.tmdb.org/t/p/w500/kAGuZsiwtwerp1ilWBBLqpWuQ6W.jpg" medium="image"/>
     </item>
     <item>
-      <title>Scene</title>
-      <link>https://www.themoviedb.org/movie/1402181</link>
-      <guid>https://www.themoviedb.org/movie/1402181</guid>
-      <description>un policier excentrique et son équipe atypique, dont le quotidien prend un tournant inattendu lorsqu’ils se voient confier une nouvelle mission.</description>
-      <enclosure url="https://image.tmdb.org/t/p/w500/kfc4w3OX8QsFm8f9MPUdmGheNl3.jpg" type="image/jpeg" length="0"/>
-      <media:thumbnail url="https://image.tmdb.org/t/p/w500/kfc4w3OX8QsFm8f9MPUdmGheNl3.jpg"/>
-      <media:content url="https://image.tmdb.org/t/p/w500/kfc4w3OX8QsFm8f9MPUdmGheNl3.jpg" medium="image"/>
-    </item>
-    <item>
       <title>Comment braquer une banque</title>
       <link>https://www.themoviedb.org/movie/1437511</link>
       <guid>https://www.themoviedb.org/movie/1437511</guid>
@@ -67,6 +58,15 @@
       <enclosure url="https://image.tmdb.org/t/p/w500/ygksy1vwcudJLscSD0tk6cLJiIQ.jpg" type="image/jpeg" length="0"/>
       <media:thumbnail url="https://image.tmdb.org/t/p/w500/ygksy1vwcudJLscSD0tk6cLJiIQ.jpg"/>
       <media:content url="https://image.tmdb.org/t/p/w500/ygksy1vwcudJLscSD0tk6cLJiIQ.jpg" medium="image"/>
+    </item>
+    <item>
+      <title>Scene</title>
+      <link>https://www.themoviedb.org/movie/1402181</link>
+      <guid>https://www.themoviedb.org/movie/1402181</guid>
+      <description>un policier excentrique et son équipe atypique, dont le quotidien prend un tournant inattendu lorsqu’ils se voient confier une nouvelle mission.</description>
+      <enclosure url="https://image.tmdb.org/t/p/w500/kfc4w3OX8QsFm8f9MPUdmGheNl3.jpg" type="image/jpeg" length="0"/>
+      <media:thumbnail url="https://image.tmdb.org/t/p/w500/kfc4w3OX8QsFm8f9MPUdmGheNl3.jpg"/>
+      <media:content url="https://image.tmdb.org/t/p/w500/kfc4w3OX8QsFm8f9MPUdmGheNl3.jpg" medium="image"/>
     </item>
     <item>
       <title>You Can See Everything</title>
@@ -123,13 +123,13 @@
       <media:content url="https://image.tmdb.org/t/p/w500/nc4imzy22Le6FG2zF4frq4xsHan.jpg" medium="image"/>
     </item>
     <item>
-      <title>Violent Night 2</title>
-      <link>https://www.themoviedb.org/movie/1078446</link>
-      <guid>https://www.themoviedb.org/movie/1078446</guid>
-      <description>Coupé du pôle Nord et coincé dans le centre commercial délabré de Silver Bell dans le New Jersey, un père Noël toujours aussi blasé et bagarreur (David Harbour) doit défendre les commerçants terrorisé</description>
-      <enclosure url="https://image.tmdb.org/t/p/w500/tJ8iq0Vu6jEi7iDwgdHgXg6jyWO.jpg" type="image/jpeg" length="0"/>
-      <media:thumbnail url="https://image.tmdb.org/t/p/w500/tJ8iq0Vu6jEi7iDwgdHgXg6jyWO.jpg"/>
-      <media:content url="https://image.tmdb.org/t/p/w500/tJ8iq0Vu6jEi7iDwgdHgXg6jyWO.jpg" medium="image"/>
+      <title>La bola negra</title>
+      <link>https://www.themoviedb.org/movie/1422041</link>
+      <guid>https://www.themoviedb.org/movie/1422041</guid>
+      <description>Espagne 1932, 1937, 2017. Trois hommes. Trois époques. Un même fil invisible de désir, de douleur et d'héritage. LA BOLA NEGRA traverse le temps pour révéler ce qui les unit.</description>
+      <enclosure url="https://image.tmdb.org/t/p/w500/ttsFxxHKwCHrtAGJt58rpNqHdFw.jpg" type="image/jpeg" length="0"/>
+      <media:thumbnail url="https://image.tmdb.org/t/p/w500/ttsFxxHKwCHrtAGJt58rpNqHdFw.jpg"/>
+      <media:content url="https://image.tmdb.org/t/p/w500/ttsFxxHKwCHrtAGJt58rpNqHdFw.jpg" medium="image"/>
     </item>
     <item>
       <title>Mon beau-père, ma belle-fille et moi</title>
