@@ -4,7 +4,7 @@
     <title>Au cinéma en ce moment</title>
     <link>https://www.themoviedb.org/movie/now-playing</link>
     <description>Films à l'affiche en France</description>
-    <lastBuildDate>Mon, 14 Dec 2026 21:58:19 -0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 00:55:20 -0000</lastBuildDate>
     <item>
       <title>Avengers : Doomsday</title>
       <link>https://www.themoviedb.org/movie/1003596</link>
@@ -15,13 +15,13 @@
       <media:content url="https://image.tmdb.org/t/p/w500/xKkL4f32x48xDD9Js7OAeHaAp4S.jpg" medium="image"/>
     </item>
     <item>
-      <title>2 Aile Arasında</title>
-      <link>https://www.themoviedb.org/movie/1301248</link>
-      <guid>https://www.themoviedb.org/movie/1301248</guid>
-      <description>Des années après s’être rencontrées pour la première fois dans le tumulte d’un mariage, deux familles se retrouvent de nouveau au cœur du chaos.</description>
-      <enclosure url="https://image.tmdb.org/t/p/w500/yxN4HqPSZxXcThktZNHd7zdInuM.jpg" type="image/jpeg" length="0"/>
-      <media:thumbnail url="https://image.tmdb.org/t/p/w500/yxN4HqPSZxXcThktZNHd7zdInuM.jpg"/>
-      <media:content url="https://image.tmdb.org/t/p/w500/yxN4HqPSZxXcThktZNHd7zdInuM.jpg" medium="image"/>
+      <title>Dune : Troisième partie</title>
+      <link>https://www.themoviedb.org/movie/1170608</link>
+      <guid>https://www.themoviedb.org/movie/1170608</guid>
+      <description>L'empereur Paul Atreides fait face aux retombées de son ascensions au pouvoir alors que des complots politiques et une guerre sainte à l'échelle de la galaxie mettent en danger l'avenir que lui seul p</description>
+      <enclosure url="https://image.tmdb.org/t/p/w500/kAGuZsiwtwerp1ilWBBLqpWuQ6W.jpg" type="image/jpeg" length="0"/>
+      <media:thumbnail url="https://image.tmdb.org/t/p/w500/kAGuZsiwtwerp1ilWBBLqpWuQ6W.jpg"/>
+      <media:content url="https://image.tmdb.org/t/p/w500/kAGuZsiwtwerp1ilWBBLqpWuQ6W.jpg" medium="image"/>
     </item>
     <item>
       <title>Hunger Games : Lever de soleil sur la moisson</title>
@@ -33,13 +33,13 @@
       <media:content url="https://image.tmdb.org/t/p/w500/7w6v7FHdTbxuKqAPiMqKxEq8hro.jpg" medium="image"/>
     </item>
     <item>
-      <title>Dune : Troisième partie</title>
-      <link>https://www.themoviedb.org/movie/1170608</link>
-      <guid>https://www.themoviedb.org/movie/1170608</guid>
-      <description>L'empereur Paul Atraides fait face aux retombées de son ascensions au pouvoir alors que des complots politiques et une guerre sainte à l'échelle de la galaxie mettent en danger l'avenir que lui seul p</description>
-      <enclosure url="https://image.tmdb.org/t/p/w500/kAGuZsiwtwerp1ilWBBLqpWuQ6W.jpg" type="image/jpeg" length="0"/>
-      <media:thumbnail url="https://image.tmdb.org/t/p/w500/kAGuZsiwtwerp1ilWBBLqpWuQ6W.jpg"/>
-      <media:content url="https://image.tmdb.org/t/p/w500/kAGuZsiwtwerp1ilWBBLqpWuQ6W.jpg" medium="image"/>
+      <title>2 Aile Arasında</title>
+      <link>https://www.themoviedb.org/movie/1301248</link>
+      <guid>https://www.themoviedb.org/movie/1301248</guid>
+      <description>Des années après s’être rencontrées pour la première fois dans le tumulte d’un mariage, deux familles se retrouvent de nouveau au cœur du chaos.</description>
+      <enclosure url="https://image.tmdb.org/t/p/w500/yxN4HqPSZxXcThktZNHd7zdInuM.jpg" type="image/jpeg" length="0"/>
+      <media:thumbnail url="https://image.tmdb.org/t/p/w500/yxN4HqPSZxXcThktZNHd7zdInuM.jpg"/>
+      <media:content url="https://image.tmdb.org/t/p/w500/yxN4HqPSZxXcThktZNHd7zdInuM.jpg" medium="image"/>
     </item>
     <item>
       <title>Comment braquer une banque</title>
@@ -87,15 +87,6 @@
       <media:content url="https://image.tmdb.org/t/p/w500/cKN3Dhlp6GY2VppTUJ5mUX6vSsS.jpg" medium="image"/>
     </item>
     <item>
-      <title>Billie, à la croisée des mondes</title>
-      <link>https://www.themoviedb.org/movie/1538497</link>
-      <guid>https://www.themoviedb.org/movie/1538497</guid>
-      <description>Une adolescente maladroite et sa mère supra-organisée découvrent que ce qui la rend unique pourrait bien provenir de pouvoirs magiques capables non seulement de chambouler leur vie mais aussi le monde</description>
-      <enclosure url="https://image.tmdb.org/t/p/w500/r2JzhxYaRlPgIndM6wGLJJftTmG.jpg" type="image/jpeg" length="0"/>
-      <media:thumbnail url="https://image.tmdb.org/t/p/w500/r2JzhxYaRlPgIndM6wGLJJftTmG.jpg"/>
-      <media:content url="https://image.tmdb.org/t/p/w500/r2JzhxYaRlPgIndM6wGLJJftTmG.jpg" medium="image"/>
-    </item>
-    <item>
       <title>Ramayana : L'avènement d'une légende</title>
       <link>https://www.themoviedb.org/movie/656908</link>
       <guid>https://www.themoviedb.org/movie/656908</guid>
@@ -103,6 +94,15 @@
       <enclosure url="https://image.tmdb.org/t/p/w500/sCqbbDIfLfO52FWjmuVOVZKkVyV.jpg" type="image/jpeg" length="0"/>
       <media:thumbnail url="https://image.tmdb.org/t/p/w500/sCqbbDIfLfO52FWjmuVOVZKkVyV.jpg"/>
       <media:content url="https://image.tmdb.org/t/p/w500/sCqbbDIfLfO52FWjmuVOVZKkVyV.jpg" medium="image"/>
+    </item>
+    <item>
+      <title>Billie, à la croisée des mondes</title>
+      <link>https://www.themoviedb.org/movie/1538497</link>
+      <guid>https://www.themoviedb.org/movie/1538497</guid>
+      <description>Une adolescente maladroite et sa mère supra-organisée découvrent que ce qui la rend unique pourrait bien provenir de pouvoirs magiques capables non seulement de chambouler leur vie mais aussi le monde</description>
+      <enclosure url="https://image.tmdb.org/t/p/w500/r2JzhxYaRlPgIndM6wGLJJftTmG.jpg" type="image/jpeg" length="0"/>
+      <media:thumbnail url="https://image.tmdb.org/t/p/w500/r2JzhxYaRlPgIndM6wGLJJftTmG.jpg"/>
+      <media:content url="https://image.tmdb.org/t/p/w500/r2JzhxYaRlPgIndM6wGLJJftTmG.jpg" medium="image"/>
     </item>
     <item>
       <title>Godzilla Minus Zero</title>
@@ -123,15 +123,6 @@
       <media:content url="https://image.tmdb.org/t/p/w500/nc4imzy22Le6FG2zF4frq4xsHan.jpg" medium="image"/>
     </item>
     <item>
-      <title>La bola negra</title>
-      <link>https://www.themoviedb.org/movie/1422041</link>
-      <guid>https://www.themoviedb.org/movie/1422041</guid>
-      <description>Espagne 1932, 1937, 2017. Trois hommes. Trois époques. Un même fil invisible de désir, de douleur et d'héritage. LA BOLA NEGRA traverse le temps pour révéler ce qui les unit.</description>
-      <enclosure url="https://image.tmdb.org/t/p/w500/ttsFxxHKwCHrtAGJt58rpNqHdFw.jpg" type="image/jpeg" length="0"/>
-      <media:thumbnail url="https://image.tmdb.org/t/p/w500/ttsFxxHKwCHrtAGJt58rpNqHdFw.jpg"/>
-      <media:content url="https://image.tmdb.org/t/p/w500/ttsFxxHKwCHrtAGJt58rpNqHdFw.jpg" medium="image"/>
-    </item>
-    <item>
       <title>Mon beau-père, ma belle-fille et moi</title>
       <link>https://www.themoviedb.org/movie/1400336</link>
       <guid>https://www.themoviedb.org/movie/1400336</guid>
@@ -139,6 +130,15 @@
       <enclosure url="https://image.tmdb.org/t/p/w500/tAJeM7WTjgkvGeCH8zjIA7kFlHW.jpg" type="image/jpeg" length="0"/>
       <media:thumbnail url="https://image.tmdb.org/t/p/w500/tAJeM7WTjgkvGeCH8zjIA7kFlHW.jpg"/>
       <media:content url="https://image.tmdb.org/t/p/w500/tAJeM7WTjgkvGeCH8zjIA7kFlHW.jpg" medium="image"/>
+    </item>
+    <item>
+      <title>La bola negra</title>
+      <link>https://www.themoviedb.org/movie/1422041</link>
+      <guid>https://www.themoviedb.org/movie/1422041</guid>
+      <description>Espagne 1932, 1937, 2017. Trois hommes. Trois époques. Un même fil invisible de désir, de douleur et d'héritage. LA BOLA NEGRA traverse le temps pour révéler ce qui les unit.</description>
+      <enclosure url="https://image.tmdb.org/t/p/w500/ttsFxxHKwCHrtAGJt58rpNqHdFw.jpg" type="image/jpeg" length="0"/>
+      <media:thumbnail url="https://image.tmdb.org/t/p/w500/ttsFxxHKwCHrtAGJt58rpNqHdFw.jpg"/>
+      <media:content url="https://image.tmdb.org/t/p/w500/ttsFxxHKwCHrtAGJt58rpNqHdFw.jpg" medium="image"/>
     </item>
   </channel>
 </rss>
