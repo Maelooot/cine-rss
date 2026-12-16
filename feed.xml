@@ -4,7 +4,7 @@
     <title>Au cinéma en ce moment</title>
     <link>https://www.themoviedb.org/movie/now-playing</link>
     <description>Films à l'affiche en France</description>
-    <lastBuildDate>Wed, 16 Dec 2026 00:55:20 -0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 15:47:55 -0000</lastBuildDate>
     <item>
       <title>Avengers : Doomsday</title>
       <link>https://www.themoviedb.org/movie/1003596</link>
@@ -60,15 +60,6 @@
       <media:content url="https://image.tmdb.org/t/p/w500/ygksy1vwcudJLscSD0tk6cLJiIQ.jpg" medium="image"/>
     </item>
     <item>
-      <title>Scene</title>
-      <link>https://www.themoviedb.org/movie/1402181</link>
-      <guid>https://www.themoviedb.org/movie/1402181</guid>
-      <description>un policier excentrique et son équipe atypique, dont le quotidien prend un tournant inattendu lorsqu’ils se voient confier une nouvelle mission.</description>
-      <enclosure url="https://image.tmdb.org/t/p/w500/kfc4w3OX8QsFm8f9MPUdmGheNl3.jpg" type="image/jpeg" length="0"/>
-      <media:thumbnail url="https://image.tmdb.org/t/p/w500/kfc4w3OX8QsFm8f9MPUdmGheNl3.jpg"/>
-      <media:content url="https://image.tmdb.org/t/p/w500/kfc4w3OX8QsFm8f9MPUdmGheNl3.jpg" medium="image"/>
-    </item>
-    <item>
       <title>You Can See Everything</title>
       <link>https://www.themoviedb.org/movie/1765072</link>
       <guid>https://www.themoviedb.org/movie/1765072</guid>
@@ -78,22 +69,22 @@
       <media:content url="https://image.tmdb.org/t/p/w500/hzRa2W9PIZkAwuijlsSMbte0bfq.jpg" medium="image"/>
     </item>
     <item>
-      <title>Ghost Soldier</title>
-      <link>https://www.themoviedb.org/movie/1562642</link>
-      <guid>https://www.themoviedb.org/movie/1562642</guid>
-      <description>Fitzgerald, un homme solitaire au passé mystérieux qui mène une vie tranquille dans sa ville natale. Lorsqu'une puissante multinationale étrangère tente de s'emparer des terres de sa communauté pour t</description>
-      <enclosure url="https://image.tmdb.org/t/p/w500/cKN3Dhlp6GY2VppTUJ5mUX6vSsS.jpg" type="image/jpeg" length="0"/>
-      <media:thumbnail url="https://image.tmdb.org/t/p/w500/cKN3Dhlp6GY2VppTUJ5mUX6vSsS.jpg"/>
-      <media:content url="https://image.tmdb.org/t/p/w500/cKN3Dhlp6GY2VppTUJ5mUX6vSsS.jpg" medium="image"/>
+      <title>I Play Rocky</title>
+      <link>https://www.themoviedb.org/movie/1286656</link>
+      <guid>https://www.themoviedb.org/movie/1286656</guid>
+      <description>L'incroyable histoire vraie d'un acteur inconnu, animé par une conviction inébranlable : il n'était pas seulement destiné à écrire Rocky, il était destiné à être Rocky Balboa.Après avoir écrit le scén</description>
+      <enclosure url="https://image.tmdb.org/t/p/w500/kFR4ItqqxZM39agxutDU8GJjBLe.jpg" type="image/jpeg" length="0"/>
+      <media:thumbnail url="https://image.tmdb.org/t/p/w500/kFR4ItqqxZM39agxutDU8GJjBLe.jpg"/>
+      <media:content url="https://image.tmdb.org/t/p/w500/kFR4ItqqxZM39agxutDU8GJjBLe.jpg" medium="image"/>
     </item>
     <item>
-      <title>Ramayana : L'avènement d'une légende</title>
-      <link>https://www.themoviedb.org/movie/656908</link>
-      <guid>https://www.themoviedb.org/movie/656908</guid>
-      <description>Une épopée ancienne suit un jeune prince et une jeune princesse dont le mariage et l'exil qui a suivi marquent le début d'un voyage légendaire. Leur histoire d'amour, de devoir et de destin ouvre la v</description>
-      <enclosure url="https://image.tmdb.org/t/p/w500/sCqbbDIfLfO52FWjmuVOVZKkVyV.jpg" type="image/jpeg" length="0"/>
-      <media:thumbnail url="https://image.tmdb.org/t/p/w500/sCqbbDIfLfO52FWjmuVOVZKkVyV.jpg"/>
-      <media:content url="https://image.tmdb.org/t/p/w500/sCqbbDIfLfO52FWjmuVOVZKkVyV.jpg" medium="image"/>
+      <title>Paper Tiger</title>
+      <link>https://www.themoviedb.org/movie/1381273</link>
+      <guid>https://www.themoviedb.org/movie/1381273</guid>
+      <description>New York, 1986. Irwin et Hester Pearl mènent une existence tranquille dans le quartier de Queens, avec leurs deux garçons adolescents, Scott et Ben. Un soir, Gary, le frère d'Irwin, réapparaît après u</description>
+      <enclosure url="https://image.tmdb.org/t/p/w500/iceyq180BysRLlB8s1rf8r5wqin.jpg" type="image/jpeg" length="0"/>
+      <media:thumbnail url="https://image.tmdb.org/t/p/w500/iceyq180BysRLlB8s1rf8r5wqin.jpg"/>
+      <media:content url="https://image.tmdb.org/t/p/w500/iceyq180BysRLlB8s1rf8r5wqin.jpg" medium="image"/>
     </item>
     <item>
       <title>Billie, à la croisée des mondes</title>
@@ -103,15 +94,6 @@
       <enclosure url="https://image.tmdb.org/t/p/w500/r2JzhxYaRlPgIndM6wGLJJftTmG.jpg" type="image/jpeg" length="0"/>
       <media:thumbnail url="https://image.tmdb.org/t/p/w500/r2JzhxYaRlPgIndM6wGLJJftTmG.jpg"/>
       <media:content url="https://image.tmdb.org/t/p/w500/r2JzhxYaRlPgIndM6wGLJJftTmG.jpg" medium="image"/>
-    </item>
-    <item>
-      <title>Godzilla Minus Zero</title>
-      <link>https://www.themoviedb.org/movie/1381071</link>
-      <guid>https://www.themoviedb.org/movie/1381071</guid>
-      <description>Japon après la Seconde Guerre mondiale, Shikishima Koichi, un ancien pilote kamikaze survit à une rencontre avec Godzilla et souffre de symptômes de stress post-traumatique. Lorsque la créature réappa</description>
-      <enclosure url="https://image.tmdb.org/t/p/w500/cZrs6whBv4JpPxsNJ2ZefhgUUEF.jpg" type="image/jpeg" length="0"/>
-      <media:thumbnail url="https://image.tmdb.org/t/p/w500/cZrs6whBv4JpPxsNJ2ZefhgUUEF.jpg"/>
-      <media:content url="https://image.tmdb.org/t/p/w500/cZrs6whBv4JpPxsNJ2ZefhgUUEF.jpg" medium="image"/>
     </item>
     <item>
       <title>Scrooge</title>
@@ -139,6 +121,24 @@
       <enclosure url="https://image.tmdb.org/t/p/w500/ttsFxxHKwCHrtAGJt58rpNqHdFw.jpg" type="image/jpeg" length="0"/>
       <media:thumbnail url="https://image.tmdb.org/t/p/w500/ttsFxxHKwCHrtAGJt58rpNqHdFw.jpg"/>
       <media:content url="https://image.tmdb.org/t/p/w500/ttsFxxHKwCHrtAGJt58rpNqHdFw.jpg" medium="image"/>
+    </item>
+    <item>
+      <title>The Last Pickpocket in New York</title>
+      <link>https://www.themoviedb.org/movie/1458099</link>
+      <guid>https://www.themoviedb.org/movie/1458099</guid>
+      <description>Harry Lehman, pickpocket de carrière, survit depuis des décennies en subtilisant portefeuilles et objets de valeur dans les rues de New York. Mais lorsqu'il vole un objet appartenant à la mauvaise per</description>
+      <enclosure url="https://image.tmdb.org/t/p/w500/xj49i0ZKIgDibBOn6TdbhFusHVo.jpg" type="image/jpeg" length="0"/>
+      <media:thumbnail url="https://image.tmdb.org/t/p/w500/xj49i0ZKIgDibBOn6TdbhFusHVo.jpg"/>
+      <media:content url="https://image.tmdb.org/t/p/w500/xj49i0ZKIgDibBOn6TdbhFusHVo.jpg" medium="image"/>
+    </item>
+    <item>
+      <title>Violent Night 2</title>
+      <link>https://www.themoviedb.org/movie/1078446</link>
+      <guid>https://www.themoviedb.org/movie/1078446</guid>
+      <description>Coupé du pôle Nord et coincé dans le centre commercial délabré de Silver Bell dans le New Jersey, un père Noël toujours aussi blasé et bagarreur (David Harbour) doit défendre les commerçants terrorisé</description>
+      <enclosure url="https://image.tmdb.org/t/p/w500/tJ8iq0Vu6jEi7iDwgdHgXg6jyWO.jpg" type="image/jpeg" length="0"/>
+      <media:thumbnail url="https://image.tmdb.org/t/p/w500/tJ8iq0Vu6jEi7iDwgdHgXg6jyWO.jpg"/>
+      <media:content url="https://image.tmdb.org/t/p/w500/tJ8iq0Vu6jEi7iDwgdHgXg6jyWO.jpg" medium="image"/>
     </item>
   </channel>
 </rss>
