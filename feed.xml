@@ -4,7 +4,7 @@
     <title>Au cinéma en ce moment</title>
     <link>https://www.themoviedb.org/movie/now-playing</link>
     <description>Films à l'affiche en France</description>
-    <lastBuildDate>Wed, 16 Dec 2026 15:47:55 -0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 11:26:55 -0000</lastBuildDate>
     <item>
       <title>Avengers : Doomsday</title>
       <link>https://www.themoviedb.org/movie/1003596</link>
@@ -60,15 +60,6 @@
       <media:content url="https://image.tmdb.org/t/p/w500/ygksy1vwcudJLscSD0tk6cLJiIQ.jpg" medium="image"/>
     </item>
     <item>
-      <title>You Can See Everything</title>
-      <link>https://www.themoviedb.org/movie/1765072</link>
-      <guid>https://www.themoviedb.org/movie/1765072</guid>
-      <description>Trente-quatre jours avant son incarcération, Elizabeth Holmes, ancienne figure de la Silicon Valley et fondatrice déchue de Theranos, condamnée à plus de onze ans de prison pour avoir escroqué ses inv</description>
-      <enclosure url="https://image.tmdb.org/t/p/w500/hzRa2W9PIZkAwuijlsSMbte0bfq.jpg" type="image/jpeg" length="0"/>
-      <media:thumbnail url="https://image.tmdb.org/t/p/w500/hzRa2W9PIZkAwuijlsSMbte0bfq.jpg"/>
-      <media:content url="https://image.tmdb.org/t/p/w500/hzRa2W9PIZkAwuijlsSMbte0bfq.jpg" medium="image"/>
-    </item>
-    <item>
       <title>I Play Rocky</title>
       <link>https://www.themoviedb.org/movie/1286656</link>
       <guid>https://www.themoviedb.org/movie/1286656</guid>
@@ -85,6 +76,24 @@
       <enclosure url="https://image.tmdb.org/t/p/w500/iceyq180BysRLlB8s1rf8r5wqin.jpg" type="image/jpeg" length="0"/>
       <media:thumbnail url="https://image.tmdb.org/t/p/w500/iceyq180BysRLlB8s1rf8r5wqin.jpg"/>
       <media:content url="https://image.tmdb.org/t/p/w500/iceyq180BysRLlB8s1rf8r5wqin.jpg" medium="image"/>
+    </item>
+    <item>
+      <title>You Can See Everything</title>
+      <link>https://www.themoviedb.org/movie/1765072</link>
+      <guid>https://www.themoviedb.org/movie/1765072</guid>
+      <description>Trente-quatre jours avant son incarcération, Elizabeth Holmes, ancienne figure de la Silicon Valley et fondatrice déchue de Theranos, condamnée à plus de onze ans de prison pour avoir escroqué ses inv</description>
+      <enclosure url="https://image.tmdb.org/t/p/w500/hzRa2W9PIZkAwuijlsSMbte0bfq.jpg" type="image/jpeg" length="0"/>
+      <media:thumbnail url="https://image.tmdb.org/t/p/w500/hzRa2W9PIZkAwuijlsSMbte0bfq.jpg"/>
+      <media:content url="https://image.tmdb.org/t/p/w500/hzRa2W9PIZkAwuijlsSMbte0bfq.jpg" medium="image"/>
+    </item>
+    <item>
+      <title>The Last Pickpocket in New York</title>
+      <link>https://www.themoviedb.org/movie/1458099</link>
+      <guid>https://www.themoviedb.org/movie/1458099</guid>
+      <description>Harry Lehman, pickpocket de carrière, survit depuis des décennies en subtilisant portefeuilles et objets de valeur dans les rues de New York. Mais lorsqu'il vole un objet appartenant à la mauvaise per</description>
+      <enclosure url="https://image.tmdb.org/t/p/w500/ijH8eonTPxsdbVEz4ctnt1ZFdRm.jpg" type="image/jpeg" length="0"/>
+      <media:thumbnail url="https://image.tmdb.org/t/p/w500/ijH8eonTPxsdbVEz4ctnt1ZFdRm.jpg"/>
+      <media:content url="https://image.tmdb.org/t/p/w500/ijH8eonTPxsdbVEz4ctnt1ZFdRm.jpg" medium="image"/>
     </item>
     <item>
       <title>Billie, à la croisée des mondes</title>
@@ -105,15 +114,6 @@
       <media:content url="https://image.tmdb.org/t/p/w500/nc4imzy22Le6FG2zF4frq4xsHan.jpg" medium="image"/>
     </item>
     <item>
-      <title>Mon beau-père, ma belle-fille et moi</title>
-      <link>https://www.themoviedb.org/movie/1400336</link>
-      <guid>https://www.themoviedb.org/movie/1400336</guid>
-      <description>Henry Focker, fils de Greg et Pam, fait face au chaos familial lorsqu'il décide d'épouser une femme têtue qui semble totalement incompatible avec lui.</description>
-      <enclosure url="https://image.tmdb.org/t/p/w500/tAJeM7WTjgkvGeCH8zjIA7kFlHW.jpg" type="image/jpeg" length="0"/>
-      <media:thumbnail url="https://image.tmdb.org/t/p/w500/tAJeM7WTjgkvGeCH8zjIA7kFlHW.jpg"/>
-      <media:content url="https://image.tmdb.org/t/p/w500/tAJeM7WTjgkvGeCH8zjIA7kFlHW.jpg" medium="image"/>
-    </item>
-    <item>
       <title>La bola negra</title>
       <link>https://www.themoviedb.org/movie/1422041</link>
       <guid>https://www.themoviedb.org/movie/1422041</guid>
@@ -123,13 +123,13 @@
       <media:content url="https://image.tmdb.org/t/p/w500/ttsFxxHKwCHrtAGJt58rpNqHdFw.jpg" medium="image"/>
     </item>
     <item>
-      <title>The Last Pickpocket in New York</title>
-      <link>https://www.themoviedb.org/movie/1458099</link>
-      <guid>https://www.themoviedb.org/movie/1458099</guid>
-      <description>Harry Lehman, pickpocket de carrière, survit depuis des décennies en subtilisant portefeuilles et objets de valeur dans les rues de New York. Mais lorsqu'il vole un objet appartenant à la mauvaise per</description>
-      <enclosure url="https://image.tmdb.org/t/p/w500/xj49i0ZKIgDibBOn6TdbhFusHVo.jpg" type="image/jpeg" length="0"/>
-      <media:thumbnail url="https://image.tmdb.org/t/p/w500/xj49i0ZKIgDibBOn6TdbhFusHVo.jpg"/>
-      <media:content url="https://image.tmdb.org/t/p/w500/xj49i0ZKIgDibBOn6TdbhFusHVo.jpg" medium="image"/>
+      <title>Mon beau-père, ma belle-fille et moi</title>
+      <link>https://www.themoviedb.org/movie/1400336</link>
+      <guid>https://www.themoviedb.org/movie/1400336</guid>
+      <description>Henry Focker, fils de Greg et Pam, fait face au chaos familial lorsqu'il décide d'épouser une femme têtue qui semble totalement incompatible avec lui.</description>
+      <enclosure url="https://image.tmdb.org/t/p/w500/tAJeM7WTjgkvGeCH8zjIA7kFlHW.jpg" type="image/jpeg" length="0"/>
+      <media:thumbnail url="https://image.tmdb.org/t/p/w500/tAJeM7WTjgkvGeCH8zjIA7kFlHW.jpg"/>
+      <media:content url="https://image.tmdb.org/t/p/w500/tAJeM7WTjgkvGeCH8zjIA7kFlHW.jpg" medium="image"/>
     </item>
     <item>
       <title>Violent Night 2</title>
