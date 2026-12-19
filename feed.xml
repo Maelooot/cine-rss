@@ -4,7 +4,7 @@
     <title>Au cinéma en ce moment</title>
     <link>https://www.themoviedb.org/movie/now-playing</link>
     <description>Films à l'affiche en France</description>
-    <lastBuildDate>Fri, 18 Dec 2026 10:56:31 -0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 10:27:57 -0000</lastBuildDate>
     <item>
       <title>Avengers : Doomsday</title>
       <link>https://www.themoviedb.org/movie/1003596</link>
@@ -42,15 +42,6 @@
       <media:content url="https://image.tmdb.org/t/p/w500/kFR4ItqqxZM39agxutDU8GJjBLe.jpg" medium="image"/>
     </item>
     <item>
-      <title>2 Aile Arasında</title>
-      <link>https://www.themoviedb.org/movie/1301248</link>
-      <guid>https://www.themoviedb.org/movie/1301248</guid>
-      <description>Des années après s’être rencontrées pour la première fois dans le tumulte d’un mariage, deux familles se retrouvent de nouveau au cœur du chaos.</description>
-      <enclosure url="https://image.tmdb.org/t/p/w500/yxN4HqPSZxXcThktZNHd7zdInuM.jpg" type="image/jpeg" length="0"/>
-      <media:thumbnail url="https://image.tmdb.org/t/p/w500/yxN4HqPSZxXcThktZNHd7zdInuM.jpg"/>
-      <media:content url="https://image.tmdb.org/t/p/w500/yxN4HqPSZxXcThktZNHd7zdInuM.jpg" medium="image"/>
-    </item>
-    <item>
       <title>Wildwood : La prophétie de la forêt</title>
       <link>https://www.themoviedb.org/movie/791523</link>
       <guid>https://www.themoviedb.org/movie/791523</guid>
@@ -60,13 +51,22 @@
       <media:content url="https://image.tmdb.org/t/p/w500/ygksy1vwcudJLscSD0tk6cLJiIQ.jpg" medium="image"/>
     </item>
     <item>
-      <title>Comment braquer une banque</title>
-      <link>https://www.themoviedb.org/movie/1437511</link>
-      <guid>https://www.themoviedb.org/movie/1437511</guid>
-      <description>Une bande de braqueurs adeptes des réseaux sociaux diffuse ses vols de banque en ligne et devient rapidement virale. Mais leur popularité grandissante attire l'attention d'un agent du FBI expérimenté </description>
-      <enclosure url="https://image.tmdb.org/t/p/w500/9yjQAChzKS2kvPK8Ci7zoXbuIoq.jpg" type="image/jpeg" length="0"/>
-      <media:thumbnail url="https://image.tmdb.org/t/p/w500/9yjQAChzKS2kvPK8Ci7zoXbuIoq.jpg"/>
-      <media:content url="https://image.tmdb.org/t/p/w500/9yjQAChzKS2kvPK8Ci7zoXbuIoq.jpg" medium="image"/>
+      <title>2 Aile Arasında</title>
+      <link>https://www.themoviedb.org/movie/1301248</link>
+      <guid>https://www.themoviedb.org/movie/1301248</guid>
+      <description>Des années après s’être rencontrées pour la première fois dans le tumulte d’un mariage, deux familles se retrouvent de nouveau au cœur du chaos.</description>
+      <enclosure url="https://image.tmdb.org/t/p/w500/yxN4HqPSZxXcThktZNHd7zdInuM.jpg" type="image/jpeg" length="0"/>
+      <media:thumbnail url="https://image.tmdb.org/t/p/w500/yxN4HqPSZxXcThktZNHd7zdInuM.jpg"/>
+      <media:content url="https://image.tmdb.org/t/p/w500/yxN4HqPSZxXcThktZNHd7zdInuM.jpg" medium="image"/>
+    </item>
+    <item>
+      <title>You Can See Everything</title>
+      <link>https://www.themoviedb.org/movie/1765072</link>
+      <guid>https://www.themoviedb.org/movie/1765072</guid>
+      <description>Trente-quatre jours avant son incarcération, Elizabeth Holmes, ancienne figure de la Silicon Valley et fondatrice déchue de Theranos, condamnée à plus de onze ans de prison pour avoir escroqué ses inv</description>
+      <enclosure url="https://image.tmdb.org/t/p/w500/hzRa2W9PIZkAwuijlsSMbte0bfq.jpg" type="image/jpeg" length="0"/>
+      <media:thumbnail url="https://image.tmdb.org/t/p/w500/hzRa2W9PIZkAwuijlsSMbte0bfq.jpg"/>
+      <media:content url="https://image.tmdb.org/t/p/w500/hzRa2W9PIZkAwuijlsSMbte0bfq.jpg" medium="image"/>
     </item>
     <item>
       <title>Paper Tiger</title>
@@ -78,13 +78,13 @@
       <media:content url="https://image.tmdb.org/t/p/w500/iceyq180BysRLlB8s1rf8r5wqin.jpg" medium="image"/>
     </item>
     <item>
-      <title>You Can See Everything</title>
-      <link>https://www.themoviedb.org/movie/1765072</link>
-      <guid>https://www.themoviedb.org/movie/1765072</guid>
-      <description>Trente-quatre jours avant son incarcération, Elizabeth Holmes, ancienne figure de la Silicon Valley et fondatrice déchue de Theranos, condamnée à plus de onze ans de prison pour avoir escroqué ses inv</description>
-      <enclosure url="https://image.tmdb.org/t/p/w500/hzRa2W9PIZkAwuijlsSMbte0bfq.jpg" type="image/jpeg" length="0"/>
-      <media:thumbnail url="https://image.tmdb.org/t/p/w500/hzRa2W9PIZkAwuijlsSMbte0bfq.jpg"/>
-      <media:content url="https://image.tmdb.org/t/p/w500/hzRa2W9PIZkAwuijlsSMbte0bfq.jpg" medium="image"/>
+      <title>Comment braquer une banque</title>
+      <link>https://www.themoviedb.org/movie/1437511</link>
+      <guid>https://www.themoviedb.org/movie/1437511</guid>
+      <description>Une bande de braqueurs adeptes des réseaux sociaux diffuse ses vols de banque en ligne et devient rapidement virale. Mais leur popularité grandissante attire l'attention d'un agent du FBI expérimenté </description>
+      <enclosure url="https://image.tmdb.org/t/p/w500/9yjQAChzKS2kvPK8Ci7zoXbuIoq.jpg" type="image/jpeg" length="0"/>
+      <media:thumbnail url="https://image.tmdb.org/t/p/w500/9yjQAChzKS2kvPK8Ci7zoXbuIoq.jpg"/>
+      <media:content url="https://image.tmdb.org/t/p/w500/9yjQAChzKS2kvPK8Ci7zoXbuIoq.jpg" medium="image"/>
     </item>
     <item>
       <title>The Last Pickpocket in New York</title>
@@ -114,6 +114,15 @@
       <media:content url="https://image.tmdb.org/t/p/w500/nc4imzy22Le6FG2zF4frq4xsHan.jpg" medium="image"/>
     </item>
     <item>
+      <title>Jumanji : Bienvenue dans notre Monde</title>
+      <link>https://www.themoviedb.org/movie/1260649</link>
+      <guid>https://www.themoviedb.org/movie/1260649</guid>
+      <description>À Noël, Dwayne Johnson, Kevin Hart, Jack Black et Karen Gillan reprennent du service dans JUMANJI : BIENVENUE DANS NOTRE MONDE, le chapitre final de la trilogie phénomène. Nos héros pensaient avoir dé</description>
+      <enclosure url="https://image.tmdb.org/t/p/w500/xGWD6Fk3oREh7Wqhkc48oaKHSrn.jpg" type="image/jpeg" length="0"/>
+      <media:thumbnail url="https://image.tmdb.org/t/p/w500/xGWD6Fk3oREh7Wqhkc48oaKHSrn.jpg"/>
+      <media:content url="https://image.tmdb.org/t/p/w500/xGWD6Fk3oREh7Wqhkc48oaKHSrn.jpg" medium="image"/>
+    </item>
+    <item>
       <title>La bola negra</title>
       <link>https://www.themoviedb.org/movie/1422041</link>
       <guid>https://www.themoviedb.org/movie/1422041</guid>
@@ -130,15 +139,6 @@
       <enclosure url="https://image.tmdb.org/t/p/w500/tAJeM7WTjgkvGeCH8zjIA7kFlHW.jpg" type="image/jpeg" length="0"/>
       <media:thumbnail url="https://image.tmdb.org/t/p/w500/tAJeM7WTjgkvGeCH8zjIA7kFlHW.jpg"/>
       <media:content url="https://image.tmdb.org/t/p/w500/tAJeM7WTjgkvGeCH8zjIA7kFlHW.jpg" medium="image"/>
-    </item>
-    <item>
-      <title>Jumanji : Bienvenue dans notre Monde</title>
-      <link>https://www.themoviedb.org/movie/1260649</link>
-      <guid>https://www.themoviedb.org/movie/1260649</guid>
-      <description>À Noël, Dwayne Johnson, Kevin Hart, Jack Black et Karen Gillan reprennent du service dans JUMANJI : BIENVENUE DANS NOTRE MONDE, le chapitre final de la trilogie phénomène. Nos héros pensaient avoir dé</description>
-      <enclosure url="https://image.tmdb.org/t/p/w500/xGWD6Fk3oREh7Wqhkc48oaKHSrn.jpg" type="image/jpeg" length="0"/>
-      <media:thumbnail url="https://image.tmdb.org/t/p/w500/xGWD6Fk3oREh7Wqhkc48oaKHSrn.jpg"/>
-      <media:content url="https://image.tmdb.org/t/p/w500/xGWD6Fk3oREh7Wqhkc48oaKHSrn.jpg" medium="image"/>
     </item>
   </channel>
 </rss>
