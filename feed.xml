@@ -4,7 +4,7 @@
     <title>Au cinéma en ce moment</title>
     <link>https://www.themoviedb.org/movie/now-playing</link>
     <description>Films à l'affiche en France</description>
-    <lastBuildDate>Sat, 19 Dec 2026 10:27:57 -0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 10:35:28 -0000</lastBuildDate>
     <item>
       <title>Avengers : Doomsday</title>
       <link>https://www.themoviedb.org/movie/1003596</link>
@@ -28,9 +28,9 @@
       <link>https://www.themoviedb.org/movie/1300968</link>
       <guid>https://www.themoviedb.org/movie/1300968</guid>
       <description>Vingt-quatre ans avant les Jeux qui verront triompher Katniss Everdeen, Haymitch Abernathy, 16 ans, est tiré au sort pour participer aux 50ème Hunger Games, les plus cruels jamais organisés. Dans une </description>
-      <enclosure url="https://image.tmdb.org/t/p/w500/7w6v7FHdTbxuKqAPiMqKxEq8hro.jpg" type="image/jpeg" length="0"/>
-      <media:thumbnail url="https://image.tmdb.org/t/p/w500/7w6v7FHdTbxuKqAPiMqKxEq8hro.jpg"/>
-      <media:content url="https://image.tmdb.org/t/p/w500/7w6v7FHdTbxuKqAPiMqKxEq8hro.jpg" medium="image"/>
+      <enclosure url="https://image.tmdb.org/t/p/w500/lDzaqRQC9IlglkygLxZaJFBm6vB.jpg" type="image/jpeg" length="0"/>
+      <media:thumbnail url="https://image.tmdb.org/t/p/w500/lDzaqRQC9IlglkygLxZaJFBm6vB.jpg"/>
+      <media:content url="https://image.tmdb.org/t/p/w500/lDzaqRQC9IlglkygLxZaJFBm6vB.jpg" medium="image"/>
     </item>
     <item>
       <title>I Play Rocky</title>
@@ -40,6 +40,15 @@
       <enclosure url="https://image.tmdb.org/t/p/w500/kFR4ItqqxZM39agxutDU8GJjBLe.jpg" type="image/jpeg" length="0"/>
       <media:thumbnail url="https://image.tmdb.org/t/p/w500/kFR4ItqqxZM39agxutDU8GJjBLe.jpg"/>
       <media:content url="https://image.tmdb.org/t/p/w500/kFR4ItqqxZM39agxutDU8GJjBLe.jpg" medium="image"/>
+    </item>
+    <item>
+      <title>Paper Tiger</title>
+      <link>https://www.themoviedb.org/movie/1381273</link>
+      <guid>https://www.themoviedb.org/movie/1381273</guid>
+      <description>New York, 1986. Irwin et Hester Pearl mènent une existence tranquille dans le quartier de Queens, avec leurs deux garçons adolescents, Scott et Ben. Un soir, Gary, le frère d'Irwin, réapparaît après u</description>
+      <enclosure url="https://image.tmdb.org/t/p/w500/iceyq180BysRLlB8s1rf8r5wqin.jpg" type="image/jpeg" length="0"/>
+      <media:thumbnail url="https://image.tmdb.org/t/p/w500/iceyq180BysRLlB8s1rf8r5wqin.jpg"/>
+      <media:content url="https://image.tmdb.org/t/p/w500/iceyq180BysRLlB8s1rf8r5wqin.jpg" medium="image"/>
     </item>
     <item>
       <title>Wildwood : La prophétie de la forêt</title>
@@ -69,15 +78,6 @@
       <media:content url="https://image.tmdb.org/t/p/w500/hzRa2W9PIZkAwuijlsSMbte0bfq.jpg" medium="image"/>
     </item>
     <item>
-      <title>Paper Tiger</title>
-      <link>https://www.themoviedb.org/movie/1381273</link>
-      <guid>https://www.themoviedb.org/movie/1381273</guid>
-      <description>New York, 1986. Irwin et Hester Pearl mènent une existence tranquille dans le quartier de Queens, avec leurs deux garçons adolescents, Scott et Ben. Un soir, Gary, le frère d'Irwin, réapparaît après u</description>
-      <enclosure url="https://image.tmdb.org/t/p/w500/iceyq180BysRLlB8s1rf8r5wqin.jpg" type="image/jpeg" length="0"/>
-      <media:thumbnail url="https://image.tmdb.org/t/p/w500/iceyq180BysRLlB8s1rf8r5wqin.jpg"/>
-      <media:content url="https://image.tmdb.org/t/p/w500/iceyq180BysRLlB8s1rf8r5wqin.jpg" medium="image"/>
-    </item>
-    <item>
       <title>Comment braquer une banque</title>
       <link>https://www.themoviedb.org/movie/1437511</link>
       <guid>https://www.themoviedb.org/movie/1437511</guid>
@@ -96,15 +96,6 @@
       <media:content url="https://image.tmdb.org/t/p/w500/ijH8eonTPxsdbVEz4ctnt1ZFdRm.jpg" medium="image"/>
     </item>
     <item>
-      <title>Billie, à la croisée des mondes</title>
-      <link>https://www.themoviedb.org/movie/1538497</link>
-      <guid>https://www.themoviedb.org/movie/1538497</guid>
-      <description>Une adolescente maladroite et sa mère supra-organisée découvrent que ce qui la rend unique pourrait bien provenir de pouvoirs magiques capables non seulement de chambouler leur vie mais aussi le monde</description>
-      <enclosure url="https://image.tmdb.org/t/p/w500/r2JzhxYaRlPgIndM6wGLJJftTmG.jpg" type="image/jpeg" length="0"/>
-      <media:thumbnail url="https://image.tmdb.org/t/p/w500/r2JzhxYaRlPgIndM6wGLJJftTmG.jpg"/>
-      <media:content url="https://image.tmdb.org/t/p/w500/r2JzhxYaRlPgIndM6wGLJJftTmG.jpg" medium="image"/>
-    </item>
-    <item>
       <title>Scrooge</title>
       <link>https://www.themoviedb.org/movie/1567605</link>
       <guid>https://www.themoviedb.org/movie/1567605</guid>
@@ -112,6 +103,15 @@
       <enclosure url="https://image.tmdb.org/t/p/w500/nc4imzy22Le6FG2zF4frq4xsHan.jpg" type="image/jpeg" length="0"/>
       <media:thumbnail url="https://image.tmdb.org/t/p/w500/nc4imzy22Le6FG2zF4frq4xsHan.jpg"/>
       <media:content url="https://image.tmdb.org/t/p/w500/nc4imzy22Le6FG2zF4frq4xsHan.jpg" medium="image"/>
+    </item>
+    <item>
+      <title>Billie, à la croisée des mondes</title>
+      <link>https://www.themoviedb.org/movie/1538497</link>
+      <guid>https://www.themoviedb.org/movie/1538497</guid>
+      <description>Une adolescente maladroite et sa mère supra-organisée découvrent que ce qui la rend unique pourrait bien provenir de pouvoirs magiques capables non seulement de chambouler leur vie mais aussi le monde</description>
+      <enclosure url="https://image.tmdb.org/t/p/w500/r2JzhxYaRlPgIndM6wGLJJftTmG.jpg" type="image/jpeg" length="0"/>
+      <media:thumbnail url="https://image.tmdb.org/t/p/w500/r2JzhxYaRlPgIndM6wGLJJftTmG.jpg"/>
+      <media:content url="https://image.tmdb.org/t/p/w500/r2JzhxYaRlPgIndM6wGLJJftTmG.jpg" medium="image"/>
     </item>
     <item>
       <title>Jumanji : Bienvenue dans notre Monde</title>
@@ -132,13 +132,13 @@
       <media:content url="https://image.tmdb.org/t/p/w500/ttsFxxHKwCHrtAGJt58rpNqHdFw.jpg" medium="image"/>
     </item>
     <item>
-      <title>Mon beau-père, ma belle-fille et moi</title>
-      <link>https://www.themoviedb.org/movie/1400336</link>
-      <guid>https://www.themoviedb.org/movie/1400336</guid>
-      <description>Henry Focker, fils de Greg et Pam, fait face au chaos familial lorsqu'il décide d'épouser une femme têtue qui semble totalement incompatible avec lui.</description>
-      <enclosure url="https://image.tmdb.org/t/p/w500/tAJeM7WTjgkvGeCH8zjIA7kFlHW.jpg" type="image/jpeg" length="0"/>
-      <media:thumbnail url="https://image.tmdb.org/t/p/w500/tAJeM7WTjgkvGeCH8zjIA7kFlHW.jpg"/>
-      <media:content url="https://image.tmdb.org/t/p/w500/tAJeM7WTjgkvGeCH8zjIA7kFlHW.jpg" medium="image"/>
+      <title>O.M: Operation Mole</title>
+      <link>https://www.themoviedb.org/movie/1384528</link>
+      <guid>https://www.themoviedb.org/movie/1384528</guid>
+      <description>Inspiré de faits réels, ce thriller haletant suit le combat d’un homme prêt à tout pour sauver 20 bûcherons tamouls injustement arrêtés en Inde. Face à un système impitoyable, il risque sa vie pour fa</description>
+      <enclosure url="https://image.tmdb.org/t/p/w500/tDJZJYT3GMpO0UbpSdmsBUM5fFH.jpg" type="image/jpeg" length="0"/>
+      <media:thumbnail url="https://image.tmdb.org/t/p/w500/tDJZJYT3GMpO0UbpSdmsBUM5fFH.jpg"/>
+      <media:content url="https://image.tmdb.org/t/p/w500/tDJZJYT3GMpO0UbpSdmsBUM5fFH.jpg" medium="image"/>
     </item>
   </channel>
 </rss>
