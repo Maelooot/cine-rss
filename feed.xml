@@ -4,7 +4,7 @@
     <title>Au cinéma en ce moment</title>
     <link>https://www.themoviedb.org/movie/now-playing</link>
     <description>Films à l'affiche en France</description>
-    <lastBuildDate>Mon, 21 Dec 2026 12:35:45 -0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 12:24:56 -0000</lastBuildDate>
     <item>
       <title>Avengers : Doomsday</title>
       <link>https://www.themoviedb.org/movie/1003596</link>
@@ -42,13 +42,13 @@
       <media:content url="https://image.tmdb.org/t/p/w500/kFR4ItqqxZM39agxutDU8GJjBLe.jpg" medium="image"/>
     </item>
     <item>
-      <title>2 Aile Arasında</title>
-      <link>https://www.themoviedb.org/movie/1301248</link>
-      <guid>https://www.themoviedb.org/movie/1301248</guid>
-      <description>Des années après s’être rencontrées pour la première fois dans le tumulte d’un mariage, deux familles se retrouvent de nouveau au cœur du chaos.</description>
-      <enclosure url="https://image.tmdb.org/t/p/w500/yxN4HqPSZxXcThktZNHd7zdInuM.jpg" type="image/jpeg" length="0"/>
-      <media:thumbnail url="https://image.tmdb.org/t/p/w500/yxN4HqPSZxXcThktZNHd7zdInuM.jpg"/>
-      <media:content url="https://image.tmdb.org/t/p/w500/yxN4HqPSZxXcThktZNHd7zdInuM.jpg" medium="image"/>
+      <title>Le Chat Chapeauté</title>
+      <link>https://www.themoviedb.org/movie/1117898</link>
+      <guid>https://www.themoviedb.org/movie/1117898</guid>
+      <description>Une toute nouvelle aventure où malice, magie et chaos règnent en maîtres. Fidèle à lui-même, le chat sème la joie chez les enfants avec son humour irrésistible, unique et irrévérencieux, les entraînan</description>
+      <enclosure url="https://image.tmdb.org/t/p/w500/kTy1Asauh2q11X3WlZUY46UHAfg.jpg" type="image/jpeg" length="0"/>
+      <media:thumbnail url="https://image.tmdb.org/t/p/w500/kTy1Asauh2q11X3WlZUY46UHAfg.jpg"/>
+      <media:content url="https://image.tmdb.org/t/p/w500/kTy1Asauh2q11X3WlZUY46UHAfg.jpg" medium="image"/>
     </item>
     <item>
       <title>Paper Tiger</title>
@@ -58,6 +58,15 @@
       <enclosure url="https://image.tmdb.org/t/p/w500/iceyq180BysRLlB8s1rf8r5wqin.jpg" type="image/jpeg" length="0"/>
       <media:thumbnail url="https://image.tmdb.org/t/p/w500/iceyq180BysRLlB8s1rf8r5wqin.jpg"/>
       <media:content url="https://image.tmdb.org/t/p/w500/iceyq180BysRLlB8s1rf8r5wqin.jpg" medium="image"/>
+    </item>
+    <item>
+      <title>2 Aile Arasında</title>
+      <link>https://www.themoviedb.org/movie/1301248</link>
+      <guid>https://www.themoviedb.org/movie/1301248</guid>
+      <description>Des années après s’être rencontrées pour la première fois dans le tumulte d’un mariage, deux familles se retrouvent de nouveau au cœur du chaos.</description>
+      <enclosure url="https://image.tmdb.org/t/p/w500/yxN4HqPSZxXcThktZNHd7zdInuM.jpg" type="image/jpeg" length="0"/>
+      <media:thumbnail url="https://image.tmdb.org/t/p/w500/yxN4HqPSZxXcThktZNHd7zdInuM.jpg"/>
+      <media:content url="https://image.tmdb.org/t/p/w500/yxN4HqPSZxXcThktZNHd7zdInuM.jpg" medium="image"/>
     </item>
     <item>
       <title>Wildwood : La prophétie de la forêt</title>
@@ -87,15 +96,6 @@
       <media:content url="https://image.tmdb.org/t/p/w500/ijH8eonTPxsdbVEz4ctnt1ZFdRm.jpg" medium="image"/>
     </item>
     <item>
-      <title>Le Chat Chapeauté</title>
-      <link>https://www.themoviedb.org/movie/1117898</link>
-      <guid>https://www.themoviedb.org/movie/1117898</guid>
-      <description>Une toute nouvelle aventure où malice, magie et chaos règnent en maîtres. Fidèle à lui-même, le chat sème la joie chez les enfants avec son humour irrésistible, unique et irrévérencieux, les entraînan</description>
-      <enclosure url="https://image.tmdb.org/t/p/w500/kTy1Asauh2q11X3WlZUY46UHAfg.jpg" type="image/jpeg" length="0"/>
-      <media:thumbnail url="https://image.tmdb.org/t/p/w500/kTy1Asauh2q11X3WlZUY46UHAfg.jpg"/>
-      <media:content url="https://image.tmdb.org/t/p/w500/kTy1Asauh2q11X3WlZUY46UHAfg.jpg" medium="image"/>
-    </item>
-    <item>
       <title>Scrooge</title>
       <link>https://www.themoviedb.org/movie/1567605</link>
       <guid>https://www.themoviedb.org/movie/1567605</guid>
@@ -105,15 +105,6 @@
       <media:content url="https://image.tmdb.org/t/p/w500/nc4imzy22Le6FG2zF4frq4xsHan.jpg" medium="image"/>
     </item>
     <item>
-      <title>Comment braquer une banque</title>
-      <link>https://www.themoviedb.org/movie/1437511</link>
-      <guid>https://www.themoviedb.org/movie/1437511</guid>
-      <description>Une bande de braqueurs adeptes des réseaux sociaux diffuse ses vols de banque en ligne et devient rapidement virale. Mais leur popularité grandissante attire l'attention d'un agent du FBI expérimenté </description>
-      <enclosure url="https://image.tmdb.org/t/p/w500/9yjQAChzKS2kvPK8Ci7zoXbuIoq.jpg" type="image/jpeg" length="0"/>
-      <media:thumbnail url="https://image.tmdb.org/t/p/w500/9yjQAChzKS2kvPK8Ci7zoXbuIoq.jpg"/>
-      <media:content url="https://image.tmdb.org/t/p/w500/9yjQAChzKS2kvPK8Ci7zoXbuIoq.jpg" medium="image"/>
-    </item>
-    <item>
       <title>Jumanji : Bienvenue dans notre Monde</title>
       <link>https://www.themoviedb.org/movie/1260649</link>
       <guid>https://www.themoviedb.org/movie/1260649</guid>
@@ -121,6 +112,15 @@
       <enclosure url="https://image.tmdb.org/t/p/w500/xGWD6Fk3oREh7Wqhkc48oaKHSrn.jpg" type="image/jpeg" length="0"/>
       <media:thumbnail url="https://image.tmdb.org/t/p/w500/xGWD6Fk3oREh7Wqhkc48oaKHSrn.jpg"/>
       <media:content url="https://image.tmdb.org/t/p/w500/xGWD6Fk3oREh7Wqhkc48oaKHSrn.jpg" medium="image"/>
+    </item>
+    <item>
+      <title>Comment braquer une banque</title>
+      <link>https://www.themoviedb.org/movie/1437511</link>
+      <guid>https://www.themoviedb.org/movie/1437511</guid>
+      <description>Une bande de braqueurs adeptes des réseaux sociaux diffuse ses vols de banque en ligne et devient rapidement virale. Mais leur popularité grandissante attire l'attention d'un agent du FBI expérimenté </description>
+      <enclosure url="https://image.tmdb.org/t/p/w500/9yjQAChzKS2kvPK8Ci7zoXbuIoq.jpg" type="image/jpeg" length="0"/>
+      <media:thumbnail url="https://image.tmdb.org/t/p/w500/9yjQAChzKS2kvPK8Ci7zoXbuIoq.jpg"/>
+      <media:content url="https://image.tmdb.org/t/p/w500/9yjQAChzKS2kvPK8Ci7zoXbuIoq.jpg" medium="image"/>
     </item>
     <item>
       <title>Billie, à la croisée des mondes</title>
