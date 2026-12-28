@@ -4,7 +4,7 @@
     <title>Au cinéma en ce moment</title>
     <link>https://www.themoviedb.org/movie/now-playing</link>
     <description>Films à l'affiche en France</description>
-    <lastBuildDate>Sun, 27 Dec 2026 11:36:15 -0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 13:55:07 -0000</lastBuildDate>
     <item>
       <title>Avengers : Doomsday</title>
       <link>https://www.themoviedb.org/movie/1003596</link>
@@ -96,6 +96,15 @@
       <media:content url="https://image.tmdb.org/t/p/w500/yxN4HqPSZxXcThktZNHd7zdInuM.jpg" medium="image"/>
     </item>
     <item>
+      <title>La bola negra</title>
+      <link>https://www.themoviedb.org/movie/1422041</link>
+      <guid>https://www.themoviedb.org/movie/1422041</guid>
+      <description>Espagne 1932, 1937, 2017. Trois hommes. Trois époques. Un même fil invisible de désir, de douleur et d'héritage. LA BOLA NEGRA traverse le temps pour révéler ce qui les unit.</description>
+      <enclosure url="https://image.tmdb.org/t/p/w500/qPRSua5y2CvqBgi2w1UhzQWOegw.jpg" type="image/jpeg" length="0"/>
+      <media:thumbnail url="https://image.tmdb.org/t/p/w500/qPRSua5y2CvqBgi2w1UhzQWOegw.jpg"/>
+      <media:content url="https://image.tmdb.org/t/p/w500/qPRSua5y2CvqBgi2w1UhzQWOegw.jpg" medium="image"/>
+    </item>
+    <item>
       <title>Angry Birds : La grande envolée</title>
       <link>https://www.themoviedb.org/movie/1300926</link>
       <guid>https://www.themoviedb.org/movie/1300926</guid>
@@ -103,15 +112,6 @@
       <enclosure url="https://image.tmdb.org/t/p/w500/cnlM205UkaXxgwLNAkmSUyvgJQd.jpg" type="image/jpeg" length="0"/>
       <media:thumbnail url="https://image.tmdb.org/t/p/w500/cnlM205UkaXxgwLNAkmSUyvgJQd.jpg"/>
       <media:content url="https://image.tmdb.org/t/p/w500/cnlM205UkaXxgwLNAkmSUyvgJQd.jpg" medium="image"/>
-    </item>
-    <item>
-      <title>Paper Tiger</title>
-      <link>https://www.themoviedb.org/movie/1381273</link>
-      <guid>https://www.themoviedb.org/movie/1381273</guid>
-      <description>New York, 1986. Irwin et Hester Pearl mènent une existence tranquille dans le quartier de Queens, avec leurs deux garçons adolescents, Scott et Ben. Un soir, Gary, le frère d'Irwin, réapparaît après u</description>
-      <enclosure url="https://image.tmdb.org/t/p/w500/iceyq180BysRLlB8s1rf8r5wqin.jpg" type="image/jpeg" length="0"/>
-      <media:thumbnail url="https://image.tmdb.org/t/p/w500/iceyq180BysRLlB8s1rf8r5wqin.jpg"/>
-      <media:content url="https://image.tmdb.org/t/p/w500/iceyq180BysRLlB8s1rf8r5wqin.jpg" medium="image"/>
     </item>
     <item>
       <title>Billie, à la croisée des mondes</title>
@@ -123,13 +123,13 @@
       <media:content url="https://image.tmdb.org/t/p/w500/r2JzhxYaRlPgIndM6wGLJJftTmG.jpg" medium="image"/>
     </item>
     <item>
-      <title>La bola negra</title>
-      <link>https://www.themoviedb.org/movie/1422041</link>
-      <guid>https://www.themoviedb.org/movie/1422041</guid>
-      <description>Espagne 1932, 1937, 2017. Trois hommes. Trois époques. Un même fil invisible de désir, de douleur et d'héritage. LA BOLA NEGRA traverse le temps pour révéler ce qui les unit.</description>
-      <enclosure url="https://image.tmdb.org/t/p/w500/qPRSua5y2CvqBgi2w1UhzQWOegw.jpg" type="image/jpeg" length="0"/>
-      <media:thumbnail url="https://image.tmdb.org/t/p/w500/qPRSua5y2CvqBgi2w1UhzQWOegw.jpg"/>
-      <media:content url="https://image.tmdb.org/t/p/w500/qPRSua5y2CvqBgi2w1UhzQWOegw.jpg" medium="image"/>
+      <title>Paper Tiger</title>
+      <link>https://www.themoviedb.org/movie/1381273</link>
+      <guid>https://www.themoviedb.org/movie/1381273</guid>
+      <description>New York, 1986. Irwin et Hester Pearl mènent une existence tranquille dans le quartier de Queens, avec leurs deux garçons adolescents, Scott et Ben. Un soir, Gary, le frère d'Irwin, réapparaît après u</description>
+      <enclosure url="https://image.tmdb.org/t/p/w500/iceyq180BysRLlB8s1rf8r5wqin.jpg" type="image/jpeg" length="0"/>
+      <media:thumbnail url="https://image.tmdb.org/t/p/w500/iceyq180BysRLlB8s1rf8r5wqin.jpg"/>
+      <media:content url="https://image.tmdb.org/t/p/w500/iceyq180BysRLlB8s1rf8r5wqin.jpg" medium="image"/>
     </item>
     <item>
       <title>Mon beau-père, ma belle-fille et moi</title>
