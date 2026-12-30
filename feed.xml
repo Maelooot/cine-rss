@@ -4,7 +4,7 @@
     <title>Au cinéma en ce moment</title>
     <link>https://www.themoviedb.org/movie/now-playing</link>
     <description>Films à l'affiche en France</description>
-    <lastBuildDate>Tue, 29 Dec 2026 13:18:30 -0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 12:33:33 -0000</lastBuildDate>
     <item>
       <title>Avengers : Doomsday</title>
       <link>https://www.themoviedb.org/movie/1003596</link>
@@ -18,28 +18,10 @@
       <title>Dune : Troisième partie</title>
       <link>https://www.themoviedb.org/movie/1170608</link>
       <guid>https://www.themoviedb.org/movie/1170608</guid>
-      <description>L'empereur Paul Atreides fait face aux retombées de son ascensions au pouvoir alors que des complots politiques et une guerre sainte à l'échelle de la galaxie mettent en danger l'avenir que lui seul p</description>
-      <enclosure url="https://image.tmdb.org/t/p/w500/kAGuZsiwtwerp1ilWBBLqpWuQ6W.jpg" type="image/jpeg" length="0"/>
-      <media:thumbnail url="https://image.tmdb.org/t/p/w500/kAGuZsiwtwerp1ilWBBLqpWuQ6W.jpg"/>
-      <media:content url="https://image.tmdb.org/t/p/w500/kAGuZsiwtwerp1ilWBBLqpWuQ6W.jpg" medium="image"/>
-    </item>
-    <item>
-      <title>Hunger Games : Lever de soleil sur la moisson</title>
-      <link>https://www.themoviedb.org/movie/1300968</link>
-      <guid>https://www.themoviedb.org/movie/1300968</guid>
-      <description>Vingt-quatre ans avant les Jeux qui verront triompher Katniss Everdeen, Haymitch Abernathy, 16 ans, est tiré au sort pour participer aux 50ème Hunger Games, les plus cruels jamais organisés. Dans une </description>
-      <enclosure url="https://image.tmdb.org/t/p/w500/3jDPLGpt7rHqiObTWCejedi9bgw.jpg" type="image/jpeg" length="0"/>
-      <media:thumbnail url="https://image.tmdb.org/t/p/w500/3jDPLGpt7rHqiObTWCejedi9bgw.jpg"/>
-      <media:content url="https://image.tmdb.org/t/p/w500/3jDPLGpt7rHqiObTWCejedi9bgw.jpg" medium="image"/>
-    </item>
-    <item>
-      <title>King</title>
-      <link>https://www.themoviedb.org/movie/1145110</link>
-      <guid>https://www.themoviedb.org/movie/1145110</guid>
-      <description>Un tueur à gages redoutable évolue dans le milieu de la pègre tout en étant confronté à des conflits émotionnels déchirants et à une histoire d'amour.</description>
-      <enclosure url="https://image.tmdb.org/t/p/w500/mCeqj456ZX9ylpdgOfUAdffF8xM.jpg" type="image/jpeg" length="0"/>
-      <media:thumbnail url="https://image.tmdb.org/t/p/w500/mCeqj456ZX9ylpdgOfUAdffF8xM.jpg"/>
-      <media:content url="https://image.tmdb.org/t/p/w500/mCeqj456ZX9ylpdgOfUAdffF8xM.jpg" medium="image"/>
+      <description>L'empereur Paul Atréides doit affronter les conséquences de son règne alors que d'anciens alliés refont surface, que de nouvelles menaces terrifiantes surgissent et que la trahison guette dans l'ombre</description>
+      <enclosure url="https://image.tmdb.org/t/p/w500/fhVg3nhNWxG31dyGEl01HTBhzQN.jpg" type="image/jpeg" length="0"/>
+      <media:thumbnail url="https://image.tmdb.org/t/p/w500/fhVg3nhNWxG31dyGEl01HTBhzQN.jpg"/>
+      <media:content url="https://image.tmdb.org/t/p/w500/fhVg3nhNWxG31dyGEl01HTBhzQN.jpg" medium="image"/>
     </item>
     <item>
       <title>Jumanji : Bienvenue dans notre Monde</title>
@@ -51,13 +33,31 @@
       <media:content url="https://image.tmdb.org/t/p/w500/xGWD6Fk3oREh7Wqhkc48oaKHSrn.jpg" medium="image"/>
     </item>
     <item>
-      <title>Le Chat Chapeauté</title>
-      <link>https://www.themoviedb.org/movie/1117898</link>
-      <guid>https://www.themoviedb.org/movie/1117898</guid>
-      <description>Une toute nouvelle aventure où malice, magie et chaos règnent en maîtres. Fidèle à lui-même, le chat sème la joie chez les enfants avec son humour irrésistible, unique et irrévérencieux, les entraînan</description>
-      <enclosure url="https://image.tmdb.org/t/p/w500/kTy1Asauh2q11X3WlZUY46UHAfg.jpg" type="image/jpeg" length="0"/>
-      <media:thumbnail url="https://image.tmdb.org/t/p/w500/kTy1Asauh2q11X3WlZUY46UHAfg.jpg"/>
-      <media:content url="https://image.tmdb.org/t/p/w500/kTy1Asauh2q11X3WlZUY46UHAfg.jpg" medium="image"/>
+      <title>King</title>
+      <link>https://www.themoviedb.org/movie/1145110</link>
+      <guid>https://www.themoviedb.org/movie/1145110</guid>
+      <description>Un tueur à gages redoutable évolue dans le milieu de la pègre tout en étant confronté à des conflits émotionnels déchirants et à une histoire d'amour.</description>
+      <enclosure url="https://image.tmdb.org/t/p/w500/mCeqj456ZX9ylpdgOfUAdffF8xM.jpg" type="image/jpeg" length="0"/>
+      <media:thumbnail url="https://image.tmdb.org/t/p/w500/mCeqj456ZX9ylpdgOfUAdffF8xM.jpg"/>
+      <media:content url="https://image.tmdb.org/t/p/w500/mCeqj456ZX9ylpdgOfUAdffF8xM.jpg" medium="image"/>
+    </item>
+    <item>
+      <title>Werwulf : la bête maudite</title>
+      <link>https://www.themoviedb.org/movie/1421903</link>
+      <guid>https://www.themoviedb.org/movie/1421903</guid>
+      <description>L’histoire terrifiante d’un homme tourmenté qui lutte contre une malédiction se manifestant à chaque pleine lune. Tout commence dans la campagne anglaise, en 1305, alors qu’un prédateur que personne n</description>
+      <enclosure url="https://image.tmdb.org/t/p/w500/aksIcsrJ3GpmdZOSCc7agbtcFqX.jpg" type="image/jpeg" length="0"/>
+      <media:thumbnail url="https://image.tmdb.org/t/p/w500/aksIcsrJ3GpmdZOSCc7agbtcFqX.jpg"/>
+      <media:content url="https://image.tmdb.org/t/p/w500/aksIcsrJ3GpmdZOSCc7agbtcFqX.jpg" medium="image"/>
+    </item>
+    <item>
+      <title>Mon beau-père, ma belle-fille et moi</title>
+      <link>https://www.themoviedb.org/movie/1400336</link>
+      <guid>https://www.themoviedb.org/movie/1400336</guid>
+      <description>L’anxiété de Greg Furniker explose lorsqu’il apprend que son fils compte épouser sa nouvelle petite amie, Olivia. Toute la famille l’accueille, même le beau-père de Greg, Jack. Mais lorsque Greg, soup</description>
+      <enclosure url="https://image.tmdb.org/t/p/w500/tAJeM7WTjgkvGeCH8zjIA7kFlHW.jpg" type="image/jpeg" length="0"/>
+      <media:thumbnail url="https://image.tmdb.org/t/p/w500/tAJeM7WTjgkvGeCH8zjIA7kFlHW.jpg"/>
+      <media:content url="https://image.tmdb.org/t/p/w500/tAJeM7WTjgkvGeCH8zjIA7kFlHW.jpg" medium="image"/>
     </item>
     <item>
       <title>Wildwood : La prophétie de la forêt</title>
@@ -69,6 +69,15 @@
       <media:content url="https://image.tmdb.org/t/p/w500/ygksy1vwcudJLscSD0tk6cLJiIQ.jpg" medium="image"/>
     </item>
     <item>
+      <title>You Can See Everything</title>
+      <link>https://www.themoviedb.org/movie/1765072</link>
+      <guid>https://www.themoviedb.org/movie/1765072</guid>
+      <description>Trente-quatre jours avant son incarcération, Elizabeth Holmes, ancienne figure de la Silicon Valley et fondatrice déchue de Theranos, condamnée à plus de onze ans de prison pour avoir escroqué ses inv</description>
+      <enclosure url="https://image.tmdb.org/t/p/w500/hzRa2W9PIZkAwuijlsSMbte0bfq.jpg" type="image/jpeg" length="0"/>
+      <media:thumbnail url="https://image.tmdb.org/t/p/w500/hzRa2W9PIZkAwuijlsSMbte0bfq.jpg"/>
+      <media:content url="https://image.tmdb.org/t/p/w500/hzRa2W9PIZkAwuijlsSMbte0bfq.jpg" medium="image"/>
+    </item>
+    <item>
       <title>I Play Rocky</title>
       <link>https://www.themoviedb.org/movie/1286656</link>
       <guid>https://www.themoviedb.org/movie/1286656</guid>
@@ -78,13 +87,13 @@
       <media:content url="https://image.tmdb.org/t/p/w500/qY5KwIwC3MsfFXLEVVnR8GJFMro.jpg" medium="image"/>
     </item>
     <item>
-      <title>You Can See Everything</title>
-      <link>https://www.themoviedb.org/movie/1765072</link>
-      <guid>https://www.themoviedb.org/movie/1765072</guid>
-      <description>Trente-quatre jours avant son incarcération, Elizabeth Holmes, ancienne figure de la Silicon Valley et fondatrice déchue de Theranos, condamnée à plus de onze ans de prison pour avoir escroqué ses inv</description>
-      <enclosure url="https://image.tmdb.org/t/p/w500/hzRa2W9PIZkAwuijlsSMbte0bfq.jpg" type="image/jpeg" length="0"/>
-      <media:thumbnail url="https://image.tmdb.org/t/p/w500/hzRa2W9PIZkAwuijlsSMbte0bfq.jpg"/>
-      <media:content url="https://image.tmdb.org/t/p/w500/hzRa2W9PIZkAwuijlsSMbte0bfq.jpg" medium="image"/>
+      <title>Le Chat Chapeauté</title>
+      <link>https://www.themoviedb.org/movie/1117898</link>
+      <guid>https://www.themoviedb.org/movie/1117898</guid>
+      <description>Une toute nouvelle aventure où malice, magie et chaos règnent en maîtres. Fidèle à lui-même, le chat sème la joie chez les enfants avec son humour irrésistible, unique et irrévérencieux, les entraînan</description>
+      <enclosure url="https://image.tmdb.org/t/p/w500/kTy1Asauh2q11X3WlZUY46UHAfg.jpg" type="image/jpeg" length="0"/>
+      <media:thumbnail url="https://image.tmdb.org/t/p/w500/kTy1Asauh2q11X3WlZUY46UHAfg.jpg"/>
+      <media:content url="https://image.tmdb.org/t/p/w500/kTy1Asauh2q11X3WlZUY46UHAfg.jpg" medium="image"/>
     </item>
     <item>
       <title>2 Aile Arasında</title>
@@ -121,15 +130,6 @@
       <enclosure url="https://image.tmdb.org/t/p/w500/r2JzhxYaRlPgIndM6wGLJJftTmG.jpg" type="image/jpeg" length="0"/>
       <media:thumbnail url="https://image.tmdb.org/t/p/w500/r2JzhxYaRlPgIndM6wGLJJftTmG.jpg"/>
       <media:content url="https://image.tmdb.org/t/p/w500/r2JzhxYaRlPgIndM6wGLJJftTmG.jpg" medium="image"/>
-    </item>
-    <item>
-      <title>Mon beau-père, ma belle-fille et moi</title>
-      <link>https://www.themoviedb.org/movie/1400336</link>
-      <guid>https://www.themoviedb.org/movie/1400336</guid>
-      <description>Henry Focker, fils de Greg et Pam, fait face au chaos familial lorsqu'il décide d'épouser une femme têtue qui semble totalement incompatible avec lui.</description>
-      <enclosure url="https://image.tmdb.org/t/p/w500/tAJeM7WTjgkvGeCH8zjIA7kFlHW.jpg" type="image/jpeg" length="0"/>
-      <media:thumbnail url="https://image.tmdb.org/t/p/w500/tAJeM7WTjgkvGeCH8zjIA7kFlHW.jpg"/>
-      <media:content url="https://image.tmdb.org/t/p/w500/tAJeM7WTjgkvGeCH8zjIA7kFlHW.jpg" medium="image"/>
     </item>
     <item>
       <title>Paper Tiger</title>
