@@ -4,7 +4,7 @@
     <title>Au cinéma en ce moment</title>
     <link>https://www.themoviedb.org/movie/now-playing</link>
     <description>Films à l'affiche en France</description>
-    <lastBuildDate>Wed, 30 Dec 2026 12:33:33 -0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 12:52:40 -0000</lastBuildDate>
     <item>
       <title>Avengers : Doomsday</title>
       <link>https://www.themoviedb.org/movie/1003596</link>
@@ -60,15 +60,6 @@
       <media:content url="https://image.tmdb.org/t/p/w500/tAJeM7WTjgkvGeCH8zjIA7kFlHW.jpg" medium="image"/>
     </item>
     <item>
-      <title>Wildwood : La prophétie de la forêt</title>
-      <link>https://www.themoviedb.org/movie/791523</link>
-      <guid>https://www.themoviedb.org/movie/791523</guid>
-      <description>Prue, une jeune fille courageuse, part à la recherche de son petit frère, enlevé et retenu dans la forêt interdite peuplée de créatures enchantées, d’alliés inattendus et d’adversaires redoutables. Ce</description>
-      <enclosure url="https://image.tmdb.org/t/p/w500/ygksy1vwcudJLscSD0tk6cLJiIQ.jpg" type="image/jpeg" length="0"/>
-      <media:thumbnail url="https://image.tmdb.org/t/p/w500/ygksy1vwcudJLscSD0tk6cLJiIQ.jpg"/>
-      <media:content url="https://image.tmdb.org/t/p/w500/ygksy1vwcudJLscSD0tk6cLJiIQ.jpg" medium="image"/>
-    </item>
-    <item>
       <title>You Can See Everything</title>
       <link>https://www.themoviedb.org/movie/1765072</link>
       <guid>https://www.themoviedb.org/movie/1765072</guid>
@@ -76,6 +67,15 @@
       <enclosure url="https://image.tmdb.org/t/p/w500/hzRa2W9PIZkAwuijlsSMbte0bfq.jpg" type="image/jpeg" length="0"/>
       <media:thumbnail url="https://image.tmdb.org/t/p/w500/hzRa2W9PIZkAwuijlsSMbte0bfq.jpg"/>
       <media:content url="https://image.tmdb.org/t/p/w500/hzRa2W9PIZkAwuijlsSMbte0bfq.jpg" medium="image"/>
+    </item>
+    <item>
+      <title>Wildwood : La prophétie de la forêt</title>
+      <link>https://www.themoviedb.org/movie/791523</link>
+      <guid>https://www.themoviedb.org/movie/791523</guid>
+      <description>Prue, une jeune fille courageuse, part à la recherche de son petit frère, enlevé et retenu dans la forêt interdite peuplée de créatures enchantées, d’alliés inattendus et d’adversaires redoutables. Ce</description>
+      <enclosure url="https://image.tmdb.org/t/p/w500/ygksy1vwcudJLscSD0tk6cLJiIQ.jpg" type="image/jpeg" length="0"/>
+      <media:thumbnail url="https://image.tmdb.org/t/p/w500/ygksy1vwcudJLscSD0tk6cLJiIQ.jpg"/>
+      <media:content url="https://image.tmdb.org/t/p/w500/ygksy1vwcudJLscSD0tk6cLJiIQ.jpg" medium="image"/>
     </item>
     <item>
       <title>I Play Rocky</title>
@@ -87,15 +87,6 @@
       <media:content url="https://image.tmdb.org/t/p/w500/qY5KwIwC3MsfFXLEVVnR8GJFMro.jpg" medium="image"/>
     </item>
     <item>
-      <title>Le Chat Chapeauté</title>
-      <link>https://www.themoviedb.org/movie/1117898</link>
-      <guid>https://www.themoviedb.org/movie/1117898</guid>
-      <description>Une toute nouvelle aventure où malice, magie et chaos règnent en maîtres. Fidèle à lui-même, le chat sème la joie chez les enfants avec son humour irrésistible, unique et irrévérencieux, les entraînan</description>
-      <enclosure url="https://image.tmdb.org/t/p/w500/kTy1Asauh2q11X3WlZUY46UHAfg.jpg" type="image/jpeg" length="0"/>
-      <media:thumbnail url="https://image.tmdb.org/t/p/w500/kTy1Asauh2q11X3WlZUY46UHAfg.jpg"/>
-      <media:content url="https://image.tmdb.org/t/p/w500/kTy1Asauh2q11X3WlZUY46UHAfg.jpg" medium="image"/>
-    </item>
-    <item>
       <title>2 Aile Arasında</title>
       <link>https://www.themoviedb.org/movie/1301248</link>
       <guid>https://www.themoviedb.org/movie/1301248</guid>
@@ -103,15 +94,6 @@
       <enclosure url="https://image.tmdb.org/t/p/w500/yxN4HqPSZxXcThktZNHd7zdInuM.jpg" type="image/jpeg" length="0"/>
       <media:thumbnail url="https://image.tmdb.org/t/p/w500/yxN4HqPSZxXcThktZNHd7zdInuM.jpg"/>
       <media:content url="https://image.tmdb.org/t/p/w500/yxN4HqPSZxXcThktZNHd7zdInuM.jpg" medium="image"/>
-    </item>
-    <item>
-      <title>Angry Birds : La grande envolée</title>
-      <link>https://www.themoviedb.org/movie/1300926</link>
-      <guid>https://www.themoviedb.org/movie/1300926</guid>
-      <description>En cette période de fêtes de fin d’année, un Angry Bird va devoir relever son plus grand défi : survivre à la paternité… tout en sauvant le monde !.</description>
-      <enclosure url="https://image.tmdb.org/t/p/w500/cnlM205UkaXxgwLNAkmSUyvgJQd.jpg" type="image/jpeg" length="0"/>
-      <media:thumbnail url="https://image.tmdb.org/t/p/w500/cnlM205UkaXxgwLNAkmSUyvgJQd.jpg"/>
-      <media:content url="https://image.tmdb.org/t/p/w500/cnlM205UkaXxgwLNAkmSUyvgJQd.jpg" medium="image"/>
     </item>
     <item>
       <title>La bola negra</title>
@@ -123,6 +105,24 @@
       <media:content url="https://image.tmdb.org/t/p/w500/qPRSua5y2CvqBgi2w1UhzQWOegw.jpg" medium="image"/>
     </item>
     <item>
+      <title>Le Chat Chapeauté</title>
+      <link>https://www.themoviedb.org/movie/1117898</link>
+      <guid>https://www.themoviedb.org/movie/1117898</guid>
+      <description>Une toute nouvelle aventure où malice, magie et chaos règnent en maîtres. Fidèle à lui-même, le chat sème la joie chez les enfants avec son humour irrésistible, unique et irrévérencieux, les entraînan</description>
+      <enclosure url="https://image.tmdb.org/t/p/w500/kTy1Asauh2q11X3WlZUY46UHAfg.jpg" type="image/jpeg" length="0"/>
+      <media:thumbnail url="https://image.tmdb.org/t/p/w500/kTy1Asauh2q11X3WlZUY46UHAfg.jpg"/>
+      <media:content url="https://image.tmdb.org/t/p/w500/kTy1Asauh2q11X3WlZUY46UHAfg.jpg" medium="image"/>
+    </item>
+    <item>
+      <title>Angry Birds : La grande envolée</title>
+      <link>https://www.themoviedb.org/movie/1300926</link>
+      <guid>https://www.themoviedb.org/movie/1300926</guid>
+      <description>En cette période de fêtes de fin d’année, un Angry Bird va devoir relever son plus grand défi : survivre à la paternité… tout en sauvant le monde !.</description>
+      <enclosure url="https://image.tmdb.org/t/p/w500/cnlM205UkaXxgwLNAkmSUyvgJQd.jpg" type="image/jpeg" length="0"/>
+      <media:thumbnail url="https://image.tmdb.org/t/p/w500/cnlM205UkaXxgwLNAkmSUyvgJQd.jpg"/>
+      <media:content url="https://image.tmdb.org/t/p/w500/cnlM205UkaXxgwLNAkmSUyvgJQd.jpg" medium="image"/>
+    </item>
+    <item>
       <title>Billie, à la croisée des mondes</title>
       <link>https://www.themoviedb.org/movie/1538497</link>
       <guid>https://www.themoviedb.org/movie/1538497</guid>
@@ -132,13 +132,13 @@
       <media:content url="https://image.tmdb.org/t/p/w500/r2JzhxYaRlPgIndM6wGLJJftTmG.jpg" medium="image"/>
     </item>
     <item>
-      <title>Paper Tiger</title>
-      <link>https://www.themoviedb.org/movie/1381273</link>
-      <guid>https://www.themoviedb.org/movie/1381273</guid>
-      <description>New York, 1986. Irwin et Hester Pearl mènent une existence tranquille dans le quartier de Queens, avec leurs deux garçons adolescents, Scott et Ben. Un soir, Gary, le frère d'Irwin, réapparaît après u</description>
-      <enclosure url="https://image.tmdb.org/t/p/w500/iceyq180BysRLlB8s1rf8r5wqin.jpg" type="image/jpeg" length="0"/>
-      <media:thumbnail url="https://image.tmdb.org/t/p/w500/iceyq180BysRLlB8s1rf8r5wqin.jpg"/>
-      <media:content url="https://image.tmdb.org/t/p/w500/iceyq180BysRLlB8s1rf8r5wqin.jpg" medium="image"/>
+      <title>Rafadan Tayfa: Gordion</title>
+      <link>https://www.themoviedb.org/movie/1234054</link>
+      <guid>https://www.themoviedb.org/movie/1234054</guid>
+      <description></description>
+      <enclosure url="https://image.tmdb.org/t/p/w500/rxmeK2viKGiLWachtO6tJ89hP08.jpg" type="image/jpeg" length="0"/>
+      <media:thumbnail url="https://image.tmdb.org/t/p/w500/rxmeK2viKGiLWachtO6tJ89hP08.jpg"/>
+      <media:content url="https://image.tmdb.org/t/p/w500/rxmeK2viKGiLWachtO6tJ89hP08.jpg" medium="image"/>
     </item>
   </channel>
 </rss>
