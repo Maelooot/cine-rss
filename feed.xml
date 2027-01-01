@@ -4,7 +4,7 @@
     <title>Au cinéma en ce moment</title>
     <link>https://www.themoviedb.org/movie/now-playing</link>
     <description>Films à l'affiche en France</description>
-    <lastBuildDate>Thu, 31 Dec 2026 12:52:40 -0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 13:24:57 -0000</lastBuildDate>
     <item>
       <title>Avengers : Doomsday</title>
       <link>https://www.themoviedb.org/movie/1003596</link>
@@ -19,9 +19,9 @@
       <link>https://www.themoviedb.org/movie/1170608</link>
       <guid>https://www.themoviedb.org/movie/1170608</guid>
       <description>L'empereur Paul Atréides doit affronter les conséquences de son règne alors que d'anciens alliés refont surface, que de nouvelles menaces terrifiantes surgissent et que la trahison guette dans l'ombre</description>
-      <enclosure url="https://image.tmdb.org/t/p/w500/fhVg3nhNWxG31dyGEl01HTBhzQN.jpg" type="image/jpeg" length="0"/>
-      <media:thumbnail url="https://image.tmdb.org/t/p/w500/fhVg3nhNWxG31dyGEl01HTBhzQN.jpg"/>
-      <media:content url="https://image.tmdb.org/t/p/w500/fhVg3nhNWxG31dyGEl01HTBhzQN.jpg" medium="image"/>
+      <enclosure url="https://image.tmdb.org/t/p/w500/kAGuZsiwtwerp1ilWBBLqpWuQ6W.jpg" type="image/jpeg" length="0"/>
+      <media:thumbnail url="https://image.tmdb.org/t/p/w500/kAGuZsiwtwerp1ilWBBLqpWuQ6W.jpg"/>
+      <media:content url="https://image.tmdb.org/t/p/w500/kAGuZsiwtwerp1ilWBBLqpWuQ6W.jpg" medium="image"/>
     </item>
     <item>
       <title>Jumanji : Bienvenue dans notre Monde</title>
@@ -105,15 +105,6 @@
       <media:content url="https://image.tmdb.org/t/p/w500/qPRSua5y2CvqBgi2w1UhzQWOegw.jpg" medium="image"/>
     </item>
     <item>
-      <title>Le Chat Chapeauté</title>
-      <link>https://www.themoviedb.org/movie/1117898</link>
-      <guid>https://www.themoviedb.org/movie/1117898</guid>
-      <description>Une toute nouvelle aventure où malice, magie et chaos règnent en maîtres. Fidèle à lui-même, le chat sème la joie chez les enfants avec son humour irrésistible, unique et irrévérencieux, les entraînan</description>
-      <enclosure url="https://image.tmdb.org/t/p/w500/kTy1Asauh2q11X3WlZUY46UHAfg.jpg" type="image/jpeg" length="0"/>
-      <media:thumbnail url="https://image.tmdb.org/t/p/w500/kTy1Asauh2q11X3WlZUY46UHAfg.jpg"/>
-      <media:content url="https://image.tmdb.org/t/p/w500/kTy1Asauh2q11X3WlZUY46UHAfg.jpg" medium="image"/>
-    </item>
-    <item>
       <title>Angry Birds : La grande envolée</title>
       <link>https://www.themoviedb.org/movie/1300926</link>
       <guid>https://www.themoviedb.org/movie/1300926</guid>
@@ -121,6 +112,15 @@
       <enclosure url="https://image.tmdb.org/t/p/w500/cnlM205UkaXxgwLNAkmSUyvgJQd.jpg" type="image/jpeg" length="0"/>
       <media:thumbnail url="https://image.tmdb.org/t/p/w500/cnlM205UkaXxgwLNAkmSUyvgJQd.jpg"/>
       <media:content url="https://image.tmdb.org/t/p/w500/cnlM205UkaXxgwLNAkmSUyvgJQd.jpg" medium="image"/>
+    </item>
+    <item>
+      <title>Le Chat Chapeauté</title>
+      <link>https://www.themoviedb.org/movie/1117898</link>
+      <guid>https://www.themoviedb.org/movie/1117898</guid>
+      <description>Une toute nouvelle aventure où malice, magie et chaos règnent en maîtres. Fidèle à lui-même, le chat sème la joie chez les enfants avec son humour irrésistible, unique et irrévérencieux, les entraînan</description>
+      <enclosure url="https://image.tmdb.org/t/p/w500/kTy1Asauh2q11X3WlZUY46UHAfg.jpg" type="image/jpeg" length="0"/>
+      <media:thumbnail url="https://image.tmdb.org/t/p/w500/kTy1Asauh2q11X3WlZUY46UHAfg.jpg"/>
+      <media:content url="https://image.tmdb.org/t/p/w500/kTy1Asauh2q11X3WlZUY46UHAfg.jpg" medium="image"/>
     </item>
     <item>
       <title>Billie, à la croisée des mondes</title>
@@ -132,13 +132,13 @@
       <media:content url="https://image.tmdb.org/t/p/w500/r2JzhxYaRlPgIndM6wGLJJftTmG.jpg" medium="image"/>
     </item>
     <item>
-      <title>Rafadan Tayfa: Gordion</title>
-      <link>https://www.themoviedb.org/movie/1234054</link>
-      <guid>https://www.themoviedb.org/movie/1234054</guid>
-      <description></description>
-      <enclosure url="https://image.tmdb.org/t/p/w500/rxmeK2viKGiLWachtO6tJ89hP08.jpg" type="image/jpeg" length="0"/>
-      <media:thumbnail url="https://image.tmdb.org/t/p/w500/rxmeK2viKGiLWachtO6tJ89hP08.jpg"/>
-      <media:content url="https://image.tmdb.org/t/p/w500/rxmeK2viKGiLWachtO6tJ89hP08.jpg" medium="image"/>
+      <title>Fatherland</title>
+      <link>https://www.themoviedb.org/movie/1437696</link>
+      <guid>https://www.themoviedb.org/movie/1437696</guid>
+      <description>En 1949, Thomas Mann, lauréat du prix Nobel de littérature, retourne pour la première fois en Allemagne depuis la fin de la guerre, accompagné de sa fille Erika, actrice, écrivain et pilote de rallye.</description>
+      <enclosure url="https://image.tmdb.org/t/p/w500/z8qlHO94lYIsZ7EKS4FVe6TwsGo.jpg" type="image/jpeg" length="0"/>
+      <media:thumbnail url="https://image.tmdb.org/t/p/w500/z8qlHO94lYIsZ7EKS4FVe6TwsGo.jpg"/>
+      <media:content url="https://image.tmdb.org/t/p/w500/z8qlHO94lYIsZ7EKS4FVe6TwsGo.jpg" medium="image"/>
     </item>
   </channel>
 </rss>
