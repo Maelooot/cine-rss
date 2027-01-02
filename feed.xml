@@ -4,7 +4,7 @@
     <title>Au cinéma en ce moment</title>
     <link>https://www.themoviedb.org/movie/now-playing</link>
     <description>Films à l'affiche en France</description>
-    <lastBuildDate>Fri, 01 Jan 2027 13:24:57 -0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 11:57:17 -0000</lastBuildDate>
     <item>
       <title>Avengers : Doomsday</title>
       <link>https://www.themoviedb.org/movie/1003596</link>
@@ -78,15 +78,6 @@
       <media:content url="https://image.tmdb.org/t/p/w500/ygksy1vwcudJLscSD0tk6cLJiIQ.jpg" medium="image"/>
     </item>
     <item>
-      <title>I Play Rocky</title>
-      <link>https://www.themoviedb.org/movie/1286656</link>
-      <guid>https://www.themoviedb.org/movie/1286656</guid>
-      <description>L'incroyable histoire vraie d'un acteur inconnu, animé par une conviction inébranlable : il n'était pas seulement destiné à écrire Rocky, il était destiné à être Rocky Balboa.Après avoir écrit le scén</description>
-      <enclosure url="https://image.tmdb.org/t/p/w500/qY5KwIwC3MsfFXLEVVnR8GJFMro.jpg" type="image/jpeg" length="0"/>
-      <media:thumbnail url="https://image.tmdb.org/t/p/w500/qY5KwIwC3MsfFXLEVVnR8GJFMro.jpg"/>
-      <media:content url="https://image.tmdb.org/t/p/w500/qY5KwIwC3MsfFXLEVVnR8GJFMro.jpg" medium="image"/>
-    </item>
-    <item>
       <title>2 Aile Arasında</title>
       <link>https://www.themoviedb.org/movie/1301248</link>
       <guid>https://www.themoviedb.org/movie/1301248</guid>
@@ -94,6 +85,15 @@
       <enclosure url="https://image.tmdb.org/t/p/w500/yxN4HqPSZxXcThktZNHd7zdInuM.jpg" type="image/jpeg" length="0"/>
       <media:thumbnail url="https://image.tmdb.org/t/p/w500/yxN4HqPSZxXcThktZNHd7zdInuM.jpg"/>
       <media:content url="https://image.tmdb.org/t/p/w500/yxN4HqPSZxXcThktZNHd7zdInuM.jpg" medium="image"/>
+    </item>
+    <item>
+      <title>I Play Rocky</title>
+      <link>https://www.themoviedb.org/movie/1286656</link>
+      <guid>https://www.themoviedb.org/movie/1286656</guid>
+      <description>L'incroyable histoire vraie d'un acteur inconnu, animé par une conviction inébranlable : il n'était pas seulement destiné à écrire Rocky, il était destiné à être Rocky Balboa.Après avoir écrit le scén</description>
+      <enclosure url="https://image.tmdb.org/t/p/w500/qY5KwIwC3MsfFXLEVVnR8GJFMro.jpg" type="image/jpeg" length="0"/>
+      <media:thumbnail url="https://image.tmdb.org/t/p/w500/qY5KwIwC3MsfFXLEVVnR8GJFMro.jpg"/>
+      <media:content url="https://image.tmdb.org/t/p/w500/qY5KwIwC3MsfFXLEVVnR8GJFMro.jpg" medium="image"/>
     </item>
     <item>
       <title>La bola negra</title>
@@ -114,15 +114,6 @@
       <media:content url="https://image.tmdb.org/t/p/w500/cnlM205UkaXxgwLNAkmSUyvgJQd.jpg" medium="image"/>
     </item>
     <item>
-      <title>Le Chat Chapeauté</title>
-      <link>https://www.themoviedb.org/movie/1117898</link>
-      <guid>https://www.themoviedb.org/movie/1117898</guid>
-      <description>Une toute nouvelle aventure où malice, magie et chaos règnent en maîtres. Fidèle à lui-même, le chat sème la joie chez les enfants avec son humour irrésistible, unique et irrévérencieux, les entraînan</description>
-      <enclosure url="https://image.tmdb.org/t/p/w500/kTy1Asauh2q11X3WlZUY46UHAfg.jpg" type="image/jpeg" length="0"/>
-      <media:thumbnail url="https://image.tmdb.org/t/p/w500/kTy1Asauh2q11X3WlZUY46UHAfg.jpg"/>
-      <media:content url="https://image.tmdb.org/t/p/w500/kTy1Asauh2q11X3WlZUY46UHAfg.jpg" medium="image"/>
-    </item>
-    <item>
       <title>Billie, à la croisée des mondes</title>
       <link>https://www.themoviedb.org/movie/1538497</link>
       <guid>https://www.themoviedb.org/movie/1538497</guid>
@@ -130,6 +121,15 @@
       <enclosure url="https://image.tmdb.org/t/p/w500/r2JzhxYaRlPgIndM6wGLJJftTmG.jpg" type="image/jpeg" length="0"/>
       <media:thumbnail url="https://image.tmdb.org/t/p/w500/r2JzhxYaRlPgIndM6wGLJJftTmG.jpg"/>
       <media:content url="https://image.tmdb.org/t/p/w500/r2JzhxYaRlPgIndM6wGLJJftTmG.jpg" medium="image"/>
+    </item>
+    <item>
+      <title>Le Chat Chapeauté</title>
+      <link>https://www.themoviedb.org/movie/1117898</link>
+      <guid>https://www.themoviedb.org/movie/1117898</guid>
+      <description>Une toute nouvelle aventure où malice, magie et chaos règnent en maîtres. Fidèle à lui-même, le chat sème la joie chez les enfants avec son humour irrésistible, unique et irrévérencieux, les entraînan</description>
+      <enclosure url="https://image.tmdb.org/t/p/w500/kTy1Asauh2q11X3WlZUY46UHAfg.jpg" type="image/jpeg" length="0"/>
+      <media:thumbnail url="https://image.tmdb.org/t/p/w500/kTy1Asauh2q11X3WlZUY46UHAfg.jpg"/>
+      <media:content url="https://image.tmdb.org/t/p/w500/kTy1Asauh2q11X3WlZUY46UHAfg.jpg" medium="image"/>
     </item>
     <item>
       <title>Fatherland</title>
